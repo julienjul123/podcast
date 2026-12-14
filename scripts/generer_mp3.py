@@ -14,7 +14,7 @@ import tempfile
 import wave
 from pathlib import Path
 
-VOIX_EDGE = os.environ.get("VOIX_EDGE", "fr-FR-DeniseNeural"  # voix native française)
+VOIX_EDGE = os.environ.get("VOIX_EDGE", "fr-FR-DeniseNeural")  # voix native française
 DEBIT_EDGE = os.environ.get("DEBIT_EDGE", "+5%")  # débit « journal radio »
 VOIX_PIPER = os.environ.get("VOIX_PIPER", "fr_FR-siwis-medium")
 
