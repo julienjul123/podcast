@@ -1,0 +1,62 @@
+# Flux RSS du podcast quotidien
+Vérifié le 14/12/2026. Règles : pas de politique, pas de football, sources reconnues, articles détaillés.
+Quand un sujet fait débat, donner plusieurs points de vue.
+Priorité sport : ski (alpin, biathlon, fond) et handball.
+
+## Sport
+- Handball, Handnews (spécialiste) : https://www.handnews.fr/feed/
+- Biathlon, Biathlon Live (spécialiste) : https://biathlonlive.com/feed/
+- Glisse, Vojo (VTT) : https://www.vojomag.com/feed/
+- Glisse, Surf Session : https://www.surfsession.com/feed/
+- Glisse, Snowsurf (snowboard) : https://www.snowsurf.com/feed/
+- Glisse, Downdays (freeski, anglais) : https://www.downdays.eu/feed/
+- Ski alpin : pas de flux lisible trouvé, recherche web chaque jour (RTS Sport, FIS)
+
+## Monde
+- Euronews : https://fr.euronews.com/rss
+
+## Économie
+- Euronews Business : https://fr.euronews.com/rss?level=theme&name=business
+- Complément par recherche web : revues de presse FT et Wall Street Journal sur Boursorama
+
+## Tech
+- Next : https://next.ink/feed/
+- Korben : https://korben.info/feed
+
+## ESN et services numériques
+- Le Monde Informatique : https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml
+- ChannelNews (spécialiste du secteur) : https://www.channelnews.fr/feed
+- Silicon : https://www.silicon.fr/feed
+- Compléments par recherche web : Numeum, InformatiqueNews, IT Social
+
+## Nouvelles technologies et sciences
+- Futura : https://www.futura-sciences.com/rss/actualites.xml
+- Trust My Science : https://trustmyscience.com/feed/  (recouper les annonces surprenantes)
+
+## Militaire
+- Zone Militaire (Opex360) : https://www.opex360.com/feed/
+
+## Aviation
+- Aerobuzz : https://www.aerobuzz.fr/feed/
+
+## Spatial
+- Universe Today (anglais, astronomie) : https://www.universetoday.com/feed/
+- NASA (anglais) : https://www.nasa.gov/news-release/feed/
+- Phys.org Space (anglais, copie parfois en retard) : https://phys.org/rss-feed/space-news/
+- ESA et industrie spatiale : via Euronews et recherche web
+
+## Actu heureuse
+- Reasons to be Cheerful (anglais) : https://reasonstobecheerful.world/feed/
+- Good News Network (anglais, copie parfois en retard) : https://www.goodnewsnetwork.org/category/news/feed/
+- Compléments : histoires positives d'Euronews
+
+## À l'essai (promus après 3 jours réussis)
+- Skate, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/skateboarding
+- Surf, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/surfing
+- Ski de fond, FasterSkier (anglais) : https://fasterskier.com/feed/
+
+## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
+Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
+20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,
+RTS (flux), ski-nordique (flux), Ski-Chrono, Le Média Positif, ONU Info
+Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalnews.com

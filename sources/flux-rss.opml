@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+<head><title>Flux du Brief du matin</title></head>
+<body>
+  <outline text="Sport">
+    <outline type="rss" text="Handball, Handnews (spécialiste)" title="Handball, Handnews (spécialiste)" xmlUrl="https://www.handnews.fr/feed/"/>
+    <outline type="rss" text="Biathlon, Biathlon Live (spécialiste)" title="Biathlon, Biathlon Live (spécialiste)" xmlUrl="https://biathlonlive.com/feed/"/>
+  </outline>
+  <outline text="Monde">
+    <outline type="rss" text="Euronews" title="Euronews" xmlUrl="https://fr.euronews.com/rss"/>
+  </outline>
+  <outline text="Économie">
+    <outline type="rss" text="Euronews Business" title="Euronews Business" xmlUrl="https://fr.euronews.com/rss?level=theme&amp;name=business"/>
+  </outline>
+  <outline text="Tech">
+    <outline type="rss" text="Next" title="Next" xmlUrl="https://next.ink/feed/"/>
+    <outline type="rss" text="Korben" title="Korben" xmlUrl="https://korben.info/feed"/>
+  </outline>
+  <outline text="ESN et services numériques">
+    <outline type="rss" text="Le Monde Informatique" title="Le Monde Informatique" xmlUrl="https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml"/>
+    <outline type="rss" text="ChannelNews (spécialiste du secteur)" title="ChannelNews (spécialiste du secteur)" xmlUrl="https://www.channelnews.fr/feed"/>
+    <outline type="rss" text="Silicon" title="Silicon" xmlUrl="https://www.silicon.fr/feed"/>
+  </outline>
+  <outline text="Nouvelles technologies et sciences">
+    <outline type="rss" text="Futura" title="Futura" xmlUrl="https://www.futura-sciences.com/rss/actualites.xml"/>
+    <outline type="rss" text="Trust My Science" title="Trust My Science" xmlUrl="https://trustmyscience.com/feed/"/>
+  </outline>
+  <outline text="Militaire">
+    <outline type="rss" text="Zone Militaire (Opex360)" title="Zone Militaire (Opex360)" xmlUrl="https://www.opex360.com/feed/"/>
+  </outline>
+  <outline text="Aviation">
+    <outline type="rss" text="Aerobuzz" title="Aerobuzz" xmlUrl="https://www.aerobuzz.fr/feed/"/>
+  </outline>
+  <outline text="Spatial">
+    <outline type="rss" text="Universe Today (anglais, astronomie)" title="Universe Today (anglais, astronomie)" xmlUrl="https://www.universetoday.com/feed/"/>
+    <outline type="rss" text="NASA (anglais)" title="NASA (anglais)" xmlUrl="https://www.nasa.gov/news-release/feed/"/>
+    <outline type="rss" text="Phys.org Space (anglais, copie parfois en retard)" title="Phys.org Space (anglais, copie parfois en retard)" xmlUrl="https://phys.org/rss-feed/space-news/"/>
+  </outline>
+  <outline text="Actu heureuse">
+    <outline type="rss" text="Reasons to be Cheerful (anglais)" title="Reasons to be Cheerful (anglais)" xmlUrl="https://reasonstobecheerful.world/feed/"/>
+    <outline type="rss" text="Good News Network (anglais, copie parfois en retard)" title="Good News Network (anglais, copie parfois en retard)" xmlUrl="https://www.goodnewsnetwork.org/category/news/feed/"/>
+  </outline>
+</body>
+</opml>

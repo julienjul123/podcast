@@ -1,0 +1,32 @@
+name: Collecte RSS
+on:
+  schedule:
+    # Heure UTC ; deux passages avant l'épisode de 6h (Paris), GitHub pouvant être en retard.
+    - cron: "23 2 * * *"
+    - cron: "47 3 * * *"
+  push:
+    paths: ["sources/flux-rss.md", "scripts/collecter_flux.py", ".github/workflows/collecte.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collecte
+jobs:
+  rss:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install feedparser requests
+      - run: python scripts/collecter_flux.py releve
+      - name: Publier sur la branche collecte (un seul commit, sans historique)
+        run: |
+          cd releve
+          git init -q -b collecte
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "relevé RSS"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" collecte

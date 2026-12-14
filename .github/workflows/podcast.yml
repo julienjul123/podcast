@@ -1,0 +1,46 @@
+name: Podcast
+on:
+  push:
+    paths: ["episodes/*.md", "scripts/**", ".github/workflows/podcast.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: podcast
+jobs:
+  mp3:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: python -m pytest -q
+      - uses: actions/cache@v4
+        with:
+          path: voix
+          key: voix-fr_FR-siwis-medium
+      - name: Récupérer les épisodes déjà publiés
+        run: |
+          mkdir site
+          if git fetch --depth=1 origin gh-pages; then
+            git archive FETCH_HEAD | tar -x -C site
+          fi
+      - name: Générer le MP3 du dernier épisode
+        run: |
+          dernier=$(ls episodes/????-??-??.md | sort | tail -1)
+          python scripts/generer_mp3.py "$dernier" "site/$(basename "$dernier" .md).mp3"
+      - name: Construire le flux
+        run: python scripts/publier_flux.py site "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+      - name: Publier sur gh-pages (un seul commit, pour ne pas grossir le dépôt)
+        run: |
+          cd site
+          touch .nojekyll
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "publication du podcast"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
