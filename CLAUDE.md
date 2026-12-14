@@ -12,7 +12,7 @@ Quand l'utilisateur demande un changement de goût, modifier ce fichier.
 - Fraîcheur : 24 h (72 h le lundi). Ne pas répéter les 3 épisodes précédents.
 - Durée : celle indiquée dans centres-interet.md (la seule valeur qui compte).
 
-## Chaîne à 3 agents (définis dans .claude/agents/)
+## Chaîne à 4 agents (définis dans .claude/agents/)
 La session principale est le chef d'orchestre : elle lance les agents l'un après l'autre.
 Chacun écrit un fichier dans work/AAAA-MM-JJ/ (non versionné), lu par le suivant.
 
@@ -21,6 +21,7 @@ Chacun écrit un fichier dans work/AAAA-MM-JJ/ (non versionné), lu par le suiva
 | 1 | collecteur | haiku | collecte.md |
 | 2 | agregateur | sonnet | dossier.md |
 | 3 | redacteur-en-chef | sonnet | episodes/AAAA-MM-JJ.md |
+| 4 | relecteur | sonnet | episodes/AAAA-MM-JJ.md corrigé, work/AAAA-MM-JJ/relecture.md |
 
 Si un type d'agent n'est pas disponible, lancer un agent générique avec le modèle indiqué
 et lui donner le contenu de son fichier comme consigne.

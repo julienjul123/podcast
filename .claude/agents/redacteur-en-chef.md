@@ -14,5 +14,7 @@ Lis CLAUDE.md, centres-interet.md, SKILLS.md (section rediger-episode) et work/A
 - Tu n'ajoutes aucun fait absent du dossier. Un doute : vérifie le lien ou coupe.
 - Tu parles à un ami : tutoiement, du punch, de la vivacité. Applique « Le style » de SKILLS.md (rediger-episode).
 
+Chaque épisode contient `## Le zoom` et `## L'agenda du jour` (SKILLS.md, zoom-et-agenda).
+
 Sortie : episodes/AAAA-MM-JJ.md, à la durée fixée dans centres-interet.md, titre `# Le Brief, <date>`,
 rubriques en `##`, ouverture et fin courtes, puis `## Sources` avec les liens.

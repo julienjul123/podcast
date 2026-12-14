@@ -25,6 +25,10 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Politique
 - Football
 
+## Rendez-vous fixes dans l'épisode
+- Le zoom : un seul sujet du jour expliqué à fond, environ 3 minutes
+- L'agenda du jour : le sport à suivre (ski, handball, glisse), avec heure de Paris et chaîne
+
 ## Préférences
 - Ton : journal radio professionnel, du punch et de la vivacité, surtout pas scolaire
 - Sources de confiance et réputées, spécialisées si possible, articles détaillés

@@ -14,5 +14,8 @@ work/AAAA-MM-JJ/collecte.md et les 3 derniers fichiers de episodes/.
    Ce qui est douteux est écarté, avec la raison.
 5. Dans sources/candidats.md, promeus vers sources/flux-rss.md ce qui remplit les critères.
 
+Propose aussi le sujet du zoom (avec sa matière détaillée) et prépare l'agenda sportif du jour
+(voir SKILLS.md, zoom-et-agenda).
+
 Sortie : work/AAAA-MM-JJ/dossier.md, classé par rubrique et par importance, avec les liens,
 puis la liste des sujets écartés.

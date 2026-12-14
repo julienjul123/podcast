@@ -44,10 +44,23 @@ Le style : une matinale de radio qui a de l'allure, pas un exposé.
   les formules courtes restent pour les lancements et les brèves.
 - On s'adresse à « vous » dans les conseils, comme à l'antenne.
 
+## zoom-et-agenda
+Quand : agrégateur puis rédacteur, à chaque épisode.
+- Zoom (`## Le zoom`, environ 450 mots) : le sujet le plus riche du jour, avec contexte, enjeux, points de vue
+  et ce qu'il faut suivre. Il faut au moins 2 sources indépendantes. Ne pas le répéter ailleurs.
+- Agenda (`## L'agenda du jour`, juste avant la fin) : rencontres et courses du jour, heure de Paris,
+  chaîne. Vérifier la date et l'année. Heure ou chaîne non vérifiée : ne pas la donner.
+
+## relire
+Quand : étape 4, agent relecteur, avant publication.
+Comparer chaque nom, chiffre, date et résultat du script au dossier ; corriger ou supprimer ce qui ne
+s'y trouve pas ; contrôler exclusions, durée et section Sources.
+
 ## mp3-et-flux
 Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml).
 - scripts/generer_mp3.py : edge-tts (fr-FR-HenriNeural), secours Piper (fr_FR-siwis-medium,
   modèle téléchargé par le serveur GitHub, données CC-BY 4.0), normalisation ffmpeg à -16 LUFS.
+- Un chapitre MP3 par titre `##` (visibles dans AntennaPod) : garder des titres courts.
 - scripts/publier_flux.py : garde 14 épisodes et écrit feed.xml.
 - Tests : `python -m pytest -q`.
 Piège : sur le serveur GitHub, un dépôt apt annexe peut répondre 403 ; ne pas faire échouer

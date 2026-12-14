@@ -36,3 +36,33 @@ def test_flux_valide_plus_recent_en_premier(tmp_path):
     enc = items[0].find("enclosure")
     assert enc.attrib == {"url": f"{BASE}/2026-12-14.mp3", "length": "6", "type": "audio/mpeg"}
     assert items[0].findtext("pubDate").startswith("Mon, 14 Dec 2026")
+
+
+def test_sections_une_par_rubrique_sans_sources():
+    from generer_mp3 import sections
+
+    md = "# Le Brief\n\n## Ouverture\nSalut.\n\n## Ski\nNeige.\n\n## Sources\n- x\n"
+    assert sections(md) == [("Ouverture", "Le Brief.\n\nOuverture.\nSalut."), ("Ski", "Ski.\nNeige.")]
+
+
+def test_mp3_avec_un_chapitre_par_rubrique(tmp_path):
+    import json
+    import subprocess
+    import wave
+
+    from generer_mp3 import assembler
+
+    def silence(texte, brut):
+        with wave.open(str(brut), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(16000)
+            w.writeframes(b"\x00\x00" * 16000 * (2 if "Neige" in texte else 1))
+
+    sortie = tmp_path / "e.mp3"
+    assembler([("Ouverture", "Salut."), ("Ski = neige", "Neige.")], silence, ".wav", sortie)
+    infos = json.loads(subprocess.check_output(
+        ["ffprobe", "-v", "error", "-show_chapters", "-of", "json", str(sortie)]))
+    assert [c["tags"]["title"] for c in infos["chapters"]] == ["Ouverture", "Ski = neige"]
+    assert round(float(infos["chapters"][1]["start_time"])) == 1
+    assert round(float(infos["chapters"][1]["end_time"])) == 3

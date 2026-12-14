@@ -33,6 +33,19 @@ def texte_a_lire(markdown: str) -> str:
     return texte
 
 
+def sections(markdown: str) -> list[tuple[str, str]]:
+    """(titre, texte à lire) pour chaque rubrique « ## » ; le titre « # » va avec la première."""
+    corps = re.split(r"(?m)^##\s*Sources\b", markdown)[0]
+    entete, *blocs = re.split(r"(?m)^(?=## )", corps)
+    if not blocs:
+        return [("Épisode", texte_a_lire(corps))]
+    blocs[0] = entete + blocs[0]
+    return [
+        (re.search(r"(?m)^## +(.+)$", bloc).group(1).strip(), texte_a_lire(bloc))
+        for bloc in blocs
+    ]
+
+
 def avec_edge(texte: str, brut: Path) -> None:
     import edge_tts
 
@@ -56,25 +69,59 @@ def avec_piper(texte: str, brut: Path) -> None:
         voix.synthesize_wav(texte, w)
 
 
-def generer(source: Path, sortie: Path) -> str:
-    texte = texte_a_lire(source.read_text(encoding="utf-8"))
+def echapper(valeur: str) -> str:
+    return re.sub(r"([=;#\\])", r"\\\1", valeur)
+
+
+def assembler(rubriques, synthese, extension: str, sortie: Path) -> None:
+    """Lit chaque rubrique, les met bout à bout et écrit un MP3 avec un chapitre par rubrique."""
     with tempfile.TemporaryDirectory() as tmp:
-        try:
-            brut, moteur = Path(tmp) / "brut.mp3", "edge-tts"
-            avec_edge(texte, brut)
-            if brut.stat().st_size < 10_000:
-                raise RuntimeError("audio edge-tts quasi vide")
-        except Exception as erreur:
-            print(f"::warning::edge-tts indisponible ({erreur}), secours Piper")
-            brut, moteur = Path(tmp) / "brut.wav", "piper"
-            avec_piper(texte, brut)
+        complet, meta = Path(tmp) / "complet.wav", Path(tmp) / "chapitres.txt"
+        lignes, position = [";FFMETADATA1"], 0
+        with wave.open(str(complet), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(44100)
+            for i, (titre, texte) in enumerate(rubriques):
+                brut, pcm = Path(tmp) / f"{i}{extension}", Path(tmp) / f"{i}.pcm.wav"
+                synthese(texte, brut)
+                subprocess.run(
+                    ["ffmpeg", "-loglevel", "error", "-y", "-i", str(brut), "-ac", "1",
+                     "-ar", "44100", "-c:a", "pcm_s16le", str(pcm)],
+                    check=True,
+                )
+                with wave.open(str(pcm), "rb") as r:
+                    images = r.getnframes()
+                    w.writeframes(r.readframes(images))
+                debut = position * 1000 // 44100
+                position += images
+                lignes += ["[CHAPTER]", "TIMEBASE=1/1000", f"START={debut}",
+                           f"END={position * 1000 // 44100}", f"title={echapper(titre)}"]
+        meta.write_text("\n".join(lignes) + "\n", encoding="utf-8")
         subprocess.run(
-            ["ffmpeg", "-loglevel", "error", "-y", "-i", str(brut),
+            ["ffmpeg", "-loglevel", "error", "-y", "-i", str(complet), "-i", str(meta),
+             "-map", "0:a", "-map_metadata", "1", "-map_chapters", "1",
              "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-b:a", "96k",
-             str(sortie)],
+             "-id3v2_version", "3", str(sortie)],
             check=True,
         )
-    return moteur
+
+
+def edge_verifie(texte: str, brut: Path) -> None:
+    avec_edge(texte, brut)
+    if brut.stat().st_size < 2_000:
+        raise RuntimeError("audio edge-tts quasi vide")
+
+
+def generer(source: Path, sortie: Path) -> str:
+    rubriques = sections(source.read_text(encoding="utf-8"))
+    try:
+        assembler(rubriques, edge_verifie, ".mp3", sortie)
+        return "edge-tts"
+    except Exception as erreur:
+        print(f"::warning::edge-tts indisponible ({erreur}), secours Piper")
+        assembler(rubriques, avec_piper, ".wav", sortie)
+        return "piper"
 
 
 if __name__ == "__main__":
