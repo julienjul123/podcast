@@ -1,0 +1,35 @@
+name: Essai des voix
+on:
+  push:
+    paths: ["essais/**", ".github/workflows/essai-voix.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: command -v ffmpeg || { sudo apt-get update || true; sudo apt-get install -y ffmpeg; }
+      - run: sudo apt-get install -y espeak-ng || true
+      - name: Générer les extraits (un environnement par moteur, un échec n'arrête pas les autres)
+        run: |
+          for paire in "edge:edge-tts" "piper:piper-tts" "kokoro:kokoro soundfile" "pocket:pocket-tts scipy" "supertonic:supertonic"; do
+            moteur=${paire%%:*}
+            python -m venv /tmp/$moteur
+            /tmp/$moteur/bin/pip install -q ${paire#*:} && /tmp/$moteur/bin/python essais/essai_voix.py $moteur sortie \
+              || echo "::warning::$moteur a échoué"
+          done
+      - name: Publier sur la branche essais-voix
+        run: |
+          cd sortie
+          git init -q -b essais-voix
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "extraits de voix"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" essais-voix

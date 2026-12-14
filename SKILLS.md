@@ -40,6 +40,8 @@ Le style : une matinale de radio qui a de l'allure, pas un exposé.
 - Un lancement par sujet, qui claque : « Alerte rouge chez Microsoft ! », « BP tourne le dos à la mer du Nord. »
 - Phrases nominales permises : « Côté dames, direction Beaver Creek. » ; question puis réponse : « La cause ? Inconnue. »
 - Le chiffre ou le résultat d'abord, l'explication ensuite.
+- Sujet important : on a le droit à des phrases plus longues, qui expliquent et relient les faits ;
+  les formules courtes restent pour les lancements et les brèves.
 - On s'adresse à « vous » dans les conseils, comme à l'antenne.
 
 ## mp3-et-flux
@@ -66,3 +68,7 @@ Quand : un dépôt devient public et son historique contient des choses à retir
 3. Vérifier les autres branches, les auteurs des commits et les messages.
 Piège : GitHub garde les anciens commits accessibles par leur identifiant (et la liste des runs
 Actions les affiche). Pour une purge complète : supprimer puis recréer le dépôt, ou demander au support.
+
+## comparer-des-voix
+Quand : chercher une meilleure voix. Modifier essais/texte.txt ou essais/essai_voix.py et pousser :
+le workflow essai-voix.yml publie les extraits sur la branche `essais-voix`.
