@@ -75,11 +75,17 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 
 - Voile, Tip & Shaft : https://www.tipandshaft.com/feed/
 - Voile, ScanVoile : https://www.scanvoile.com/feeds/posts/default
-- Voile, Mers et Bateaux : https://www.mersetbateaux.com/feed/
 - Voile, Yachting World : https://www.yachtingworld.com/feed
 - Voile, Sail World : https://www.sail-world.com/rss
 - Voile, Scuttlebutt : https://www.sailingscuttlebutt.com/feed/
-- Voile, Bateaux.com : https://www.bateaux.com/feed
+
+- Auto, Nextgen-Auto F1 : https://motorsport.nextgen-auto.com/spip.php?page=backend
+- Auto, Motorsport F1 : https://fr.motorsport.com/rss/f1/news/
+- Auto, Motorsport WRC : https://fr.motorsport.com/rss/wrc/news/
+- Auto, Motorsport Endurance : https://fr.motorsport.com/rss/wec/news/
+- Auto, F1i : https://f1i.com/feed
+- Auto, AutoHebdo : https://www.autohebdo.fr/feed
+- Auto, DailySportsCar : https://www.dailysportscar.com/feed
 
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,

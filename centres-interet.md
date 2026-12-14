@@ -8,6 +8,7 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
   Coupe de l'America
 - Glisse et sports extrêmes, dans l'esprit d'« Actu Ride » de Riding Zone : freeski, snowboard,
   freeride, surf, skate, BMX, VTT, exploits et premières (les chutes graves sans complaisance)
+- Courses automobiles : Formule 1 d'abord, puis rallye (WRC, Dakar) et endurance (24 Heures du Mans)
 - Les autres actualités sportives marquantes (toujours sans football)
 - Bricolage et hacking, logiciel et matériel : électronique, Arduino, Raspberry Pi, ESP32, impression 3D,
   logiciels libres, détournements et réparations astucieuses
@@ -36,7 +37,7 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - La météo : la France en quelques phrases, puis les Combrailles en détail
 - En Auvergne : les actus de la région
 - Le zoom : un seul sujet du jour expliqué à fond, environ 3 minutes
-- L'agenda du jour : le sport à suivre (ski, handball, voile, glisse), avec heure de Paris et chaîne
+- L'agenda du jour : le sport à suivre (ski, handball, voile, F1, glisse), avec heure de Paris et chaîne
 
 ## Préférences
 - Ton : comme les infos à la radio, posé et vivant, ni scolaire ni jovial
