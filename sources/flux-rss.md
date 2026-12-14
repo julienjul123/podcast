@@ -51,6 +51,9 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Compléments : histoires positives d'Euronews
 
 ## À l'essai (promus après 3 jours réussis)
+- Tendances tech et bricolage, Hacker News (communauté, anglais) : https://news.ycombinator.com/rss
+- Tendances tech, Lobsters (communauté, anglais) : https://lobste.rs/rss
+- Tendances auto-hébergement, Lemmy (communauté, anglais) : https://lemmy.world/feeds/c/selfhosted.xml?sort=Hot
 - Skate, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/skateboarding
 - Surf, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/surfing
 - Ski de fond, FasterSkier (anglais) : https://fasterskier.com/feed/
@@ -115,4 +118,5 @@ Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalne
 - Le Semeur Hebdo (adresse introuvable), Clermont Infos 63 (pas de flux, 404), Le Journal de l'éco (refus robots.txt)
 - Course au Large et Figaro Nautisme (403), Voiles et Voiliers (refus robots.txt), ActuNautique (ne répond pas)
 - Pinkbike (refus robots.txt)
+- Reddit (flux RSS arrêtés le 13/11/2026, accès public aux données en cours de fermeture)
 - World Surf League, worldsurfleague.com (refus robots.txt)

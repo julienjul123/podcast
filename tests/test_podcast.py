@@ -128,3 +128,19 @@ def test_l_intonation_change_d_un_paragraphe_a_l_autre():
 def test_l_intonation_a_au_moins_cinq_nuances():
     from generer_mp3 import prosodie
     assert len({prosodie(rang) for rang in range(6)}) >= 5
+
+
+def test_bulletin_neige_seulement_en_hiver():
+    from datetime import date
+    from meteo import saison_de_neige
+
+    assert saison_de_neige(date(2026, 12, 14)) and saison_de_neige(date(2027, 3, 1))
+    assert not saison_de_neige(date(2027, 7, 14))
+
+
+def test_ligne_neige_en_centimetres():
+    from meteo import ligne_neige
+
+    assert ligne_neige("Super-Besse", 0.42, [1.0, 3.5]) == (
+        "- Super-Besse : 42 cm au sol (estimation), neige fraîche 1 cm aujourd'hui et 3.5 cm demain")
+    assert "hauteur inconnue" in ligne_neige("Le Lioran", None, [None, None])

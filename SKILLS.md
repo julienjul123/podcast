@@ -91,6 +91,18 @@ Quand : chaque épisode. La météo vient du relevé (section « Météo », Ope
 - `## En Auvergne` : actus des Combrailles et du Puy-de-Dôme, même exigences de vérification.
 - Citer « Open-Meteo, données Météo-France » dans les Sources.
 
+## bulletin-neige
+Quand : épisode de novembre à avril, si le relevé contient « ### Neige » (scripts/meteo.py).
+- Rubrique `## Neige`, juste après la météo : Sancy et Lioran d'abord, puis Alpes et Pyrénées.
+- La hauteur au sol vient d'un modèle : dire « environ » ou « estimation », jamais « sur les pistes ».
+- Ouvertures de stations et pistes : à vérifier par recherche sur le site de la station ; sinon ne rien dire.
+- Le vendredi, ajouter la tendance du week-end.
+
+## tendances
+Quand : collecte quotidienne. Hacker News, Lobsters et Lemmy donnent les sujets qui montent ; un sujet
+repéré là doit être confirmé par une source éditoriale avant d'entrer dans l'épisode.
+Piège : Reddit a coupé ses flux RSS en novembre 2026 ; ne pas le collecter ni contourner.
+
 ## relire
 Quand : étape 4, agent relecteur, avant publication.
 Comparer chaque nom, chiffre, date et résultat du script au dossier ; corriger ou supprimer ce qui ne

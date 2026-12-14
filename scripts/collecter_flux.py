@@ -16,7 +16,7 @@ from urllib.robotparser import RobotFileParser
 import feedparser
 import requests
 
-from meteo import releve_meteo
+from meteo import releve_meteo, releve_neige
 
 AGENT = "LeBriefPersonnel/1.0 (lecteur RSS personnel)"
 HEURES = 76  # couvre le week-end
@@ -142,6 +142,13 @@ def collecter(liste: Path, sortie: Path) -> int:
     except Exception as erreur:
         meteo = "Indisponible : ne pas donner de météo."
         etats.append(f"- ÉCHEC météo : {nettoyer(str(erreur), 150)}")
+    try:
+        neige = releve_neige()
+        if neige:
+            meteo += "\n\n" + neige
+            etats.append("- OK neige Open-Meteo")
+    except Exception as erreur:
+        etats.append(f"- ÉCHEC neige : {nettoyer(str(erreur), 150)}")
     sortie.mkdir(parents=True, exist_ok=True)
     (sortie / "collecte-rss.md").write_text(
         f"# Relevé RSS du {maintenant:%Y-%m-%d %H:%M} UTC\n"

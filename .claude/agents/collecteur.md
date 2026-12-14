@@ -15,7 +15,8 @@ sources/flux-rss.md et sources/candidats.md.
    Chaque jour aussi, les résultats marquants des autres sports hors football (rugby, athlétisme,
    tennis, cyclisme, basket, natation, judo...).
    Cherche chaque jour du bricolage et du hacking logiciel et matériel, et l'actu des Combrailles
-   et du Puy-de-Dôme. Recopie telle quelle la section « Météo » du relevé dans collecte.md.
+   et du Puy-de-Dôme. Recopie telle quelle la section « Météo » du relevé dans collecte.md, neige comprise.
+   Repère les sujets tendance (SKILLS.md, tendances) et, en saison, les ouvertures de stations.
 3. Vérifie si tu peux récupérer d'autres sources : teste 2 à 3 nouveaux flux ou sites reconnus,
    en priorité pour les rubriques les plus faibles, et retente une fois les candidats en cours.
    Note chaque essai (réussi ou non) dans sources/candidats.md.

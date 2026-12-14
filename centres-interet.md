@@ -41,6 +41,7 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 ## Rendez-vous fixes dans l'épisode
 - La météo : la France en quelques phrases, puis les Combrailles en détail
 - En Auvergne : les actus de la région
+- Bulletin neige, de novembre à avril : Sancy, Lioran, puis Alpes et Pyrénées
 - Le zoom : un seul sujet du jour expliqué à fond, environ 3 minutes
 - L'agenda du jour : le sport à suivre (ski, handball, voile, F1, glisse), avec heure de Paris et chaîne
 

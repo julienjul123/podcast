@@ -1,4 +1,9 @@
-"""Prévisions du jour et du lendemain (Open-Meteo, modèles Météo-France, données CC BY 4.0)."""
+"""Prévisions du jour et du lendemain (Open-Meteo, modèles Météo-France, données CC BY 4.0).
+
+En saison, ajoute un bulletin neige : hauteur au sol estimée par modèle, pas mesurée sur les pistes.
+"""
+from datetime import date
+
 import requests
 
 URL = "https://api.open-meteo.com/v1/meteofrance"
@@ -9,6 +14,12 @@ LIEUX = {
                ("Strasbourg", 48.57, 7.75), ("Lyon", 45.76, 4.84), ("Bordeaux", 44.84, -0.58),
                ("Toulouse", 43.60, 1.44), ("Marseille", 43.30, 5.37)],
 }
+URL_NEIGE = "https://api.open-meteo.com/v1/forecast"
+# (nom, latitude, longitude, altitude en m) : milieu de domaine skiable
+STATIONS = [("Super-Besse", 45.51, 2.86, 1500), ("Le Mont-Dore", 45.54, 2.81, 1500),
+            ("Chastreix-Sancy", 45.52, 2.78, 1450), ("Le Lioran", 45.08, 2.75, 1500),
+            ("Val-d'Isère", 45.45, 6.98, 2400), ("Chamonix", 45.93, 6.87, 2000),
+            ("Les Deux Alpes", 45.00, 6.12, 2500), ("Saint-Lary", 42.82, 0.32, 1900)]
 CIELS = {0: "ciel clair", 1: "peu nuageux", 2: "éclaircies", 3: "couvert", 45: "brouillard",
          48: "brouillard givrant", 51: "bruine", 53: "bruine", 55: "bruine", 56: "bruine verglaçante",
          57: "bruine verglaçante", 61: "pluie faible", 63: "pluie", 65: "forte pluie",
@@ -43,3 +54,30 @@ def releve_meteo() -> str:
         lignes = [ligne(nom, p["daily"], i) for (nom, _, _), p in zip(lieux, r.json()) for i in (0, 1)]
         blocs.append(f"### {zone}\n" + "\n".join(lignes))
     return "\n\n".join(blocs)
+
+
+def saison_de_neige(jour: date) -> bool:
+    return jour.month >= 11 or jour.month <= 4
+
+
+def ligne_neige(nom: str, sol_m, fraiche_cm: list) -> str:
+    sol = "hauteur inconnue" if sol_m is None else f"{round(sol_m * 100)} cm au sol (estimation)"
+    a, d = ("?" if x is None else f"{x:g}" for x in fraiche_cm)
+    return f"- {nom} : {sol}, neige fraîche {a} cm aujourd'hui et {d} cm demain"
+
+
+def releve_neige() -> str:
+    """Vide hors saison."""
+    if not saison_de_neige(date.today()):
+        return ""
+    r = requests.get(URL_NEIGE, timeout=30, params={
+        "latitude": ",".join(str(s[1]) for s in STATIONS),
+        "longitude": ",".join(str(s[2]) for s in STATIONS),
+        "elevation": ",".join(str(s[3]) for s in STATIONS),
+        "current": "snow_depth", "daily": "snowfall_sum",
+        "timezone": "Europe/Paris", "forecast_days": 2,
+    })
+    r.raise_for_status()
+    lignes = [ligne_neige(s[0], p["current"].get("snow_depth"), p["daily"]["snowfall_sum"])
+              for s, p in zip(STATIONS, r.json())]
+    return "### Neige\n" + "\n".join(lignes)
