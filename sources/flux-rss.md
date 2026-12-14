@@ -95,6 +95,20 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Sciences, ScienceDaily (anglais) : https://www.sciencedaily.com/rss/top/science.xml
 - Sciences, Quanta Magazine (anglais) : https://www.quantamagazine.org/feed/
 
+- Ski alpin, Ski Racing : https://skiracing.com/feed/
+- Ski alpin, Planetski : https://www.planetski.eu/feed/
+- Handball, FFHandball : https://www.ffhandball.fr/feed/
+- Handball, HandNews Europe (Handball Planet) : https://www.handball-planet.com/feed/
+- Voile, Yacht.de (allemand) : https://www.yacht.de/feed
+- VTT, Vojo concurrent Pinkbike : https://www.pinkbike.com/pinkbike_xml_feed.php
+- Glisse, Unofficial Networks : https://unofficialnetworks.com/feed/
+- Montagne, Alpine Mag : https://alpinemag.fr/feed/
+- Montagne, Explorersweb : https://explorersweb.com/feed/
+- Cyber, BleepingComputer : https://www.bleepingcomputer.com/feed/
+- Cyber, Zataz : https://www.zataz.com/feed/
+- Archéologie, Archaeology Magazine : https://archaeology.org/feed/
+- Impression 3D, 3Dnatives : https://www.3dnatives.com/feed/
+
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
 20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,
