@@ -12,7 +12,9 @@ work/AAAA-MM-JJ/collecte.md et les 3 derniers fichiers de episodes/.
 3. Pour chaque sujet retenu, cherche une 2e source indépendante et vérifie dates, chiffres et noms.
 4. Étiquette CONFIRMÉ, SOURCE UNIQUE ou CONTESTÉ (avec les différents points de vue).
    Ce qui est douteux est écarté, avec la raison.
-5. Dans sources/candidats.md, promeus vers sources/flux-rss.md ce qui remplit les critères.
+5. Revois les sources à chaque lancement (SKILLS.md, revoir-les-sources) : toutes les nouvelles de
+   sources/candidats.md et « À l'essai ». Promeus, garde à l'essai ou retire de sources/flux-rss.md,
+   avec la raison en une ligne. C'est ainsi que la liste s'élargit au fil des jours.
 
 Propose aussi le sujet du zoom (avec sa matière détaillée) et prépare l'agenda sportif du jour
 (voir SKILLS.md, zoom-et-agenda).

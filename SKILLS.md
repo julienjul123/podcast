@@ -27,6 +27,14 @@ Quand : à chaque lancement, agent collecteur puis agrégateur.
    relevé suivant ; noter chaque essai dans sources/candidats.md.
 4. Retirer un flux qui échoue ; un refus va dans « Écartés ».
 
+## revoir-les-sources
+Quand : étape 2, agent agregateur, à chaque lancement.
+1. Juger chaque nouvelle source : fiable, spécialisée, datée, détaillée, à jour, sans politique ni football.
+2. Trois jours réussis et utiles : promue dans sa rubrique. Utile mais jeune : reste « À l'essai ».
+3. Peu fiable, publicitaire, muette depuis deux semaines ou en échec répété : retirée ; un refus va
+   dans « Écartés ».
+4. Noter la décision et la raison dans sources/candidats.md.
+
 ## lancer-un-workflow
 Dans une session Claude, `gh workflow run` échoue (GraphQL indisponible). Utiliser l'API REST :
 `gh api -X POST repos/julienjul123/podcast/actions/workflows/<fichier>.yml/dispatches -f ref=main`,
