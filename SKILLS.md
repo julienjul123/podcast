@@ -107,9 +107,10 @@ Quand : épisode de novembre à avril, si le relevé contient « ### Neige » (s
 - Le vendredi, ajouter la tendance du week-end.
 
 ## tendances
-Quand : collecte quotidienne. Hacker News, Lobsters et Lemmy donnent les sujets qui montent ; un sujet
+Quand : collecte quotidienne. Lemmy donne les sujets qui montent ; un sujet
 repéré là doit être confirmé par une source éditoriale avant d'entrer dans l'épisode.
-Piège : Reddit a coupé ses flux RSS en novembre 2026 ; ne pas le collecter ni contourner.
+Piège : Reddit a coupé ses flux RSS en novembre 2026 ; Hacker News et Lobsters refusent par robots.txt.
+Ne pas les collecter ni contourner.
 
 ## relire
 Quand : étape 4, agent relecteur, avant publication.
