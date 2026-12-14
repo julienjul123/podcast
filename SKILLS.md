@@ -35,6 +35,13 @@ Le style : une matinale de radio qui a de l'allure, pas un exposé.
 - Bannir « à noter », « il faut savoir que », « pour toi ça veut dire quoi » répété, les listes de résultats.
 - Le punch vient du rythme et du choix, jamais d'un fait gonflé ou inventé.
 
+Écrire comme un journal radio professionnel (modèle : episodes/2026-12-14.md) :
+- Ouverture par les gros titres : 3 ou 4 annonces très courtes.
+- Un lancement par sujet, qui claque : « Alerte rouge chez Microsoft ! », « BP tourne le dos à la mer du Nord. »
+- Phrases nominales permises : « Côté dames, direction Beaver Creek. » ; question puis réponse : « La cause ? Inconnue. »
+- Le chiffre ou le résultat d'abord, l'explication ensuite.
+- On s'adresse à « vous » dans les conseils, comme à l'antenne.
+
 ## mp3-et-flux
 Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml).
 - scripts/generer_mp3.py : edge-tts (fr-FR-HenriNeural), secours Piper (fr_FR-siwis-medium,

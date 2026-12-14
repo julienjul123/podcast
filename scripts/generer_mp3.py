@@ -14,6 +14,7 @@ import wave
 from pathlib import Path
 
 VOIX_EDGE = os.environ.get("VOIX_EDGE", "fr-FR-HenriNeural")
+DEBIT_EDGE = os.environ.get("DEBIT_EDGE", "+8%")  # débit « journal radio »
 VOIX_PIPER = os.environ.get("VOIX_PIPER", "fr_FR-siwis-medium")
 
 
@@ -35,7 +36,7 @@ def texte_a_lire(markdown: str) -> str:
 def avec_edge(texte: str, brut: Path) -> None:
     import edge_tts
 
-    asyncio.run(edge_tts.Communicate(texte, VOIX_EDGE).save(str(brut)))
+    asyncio.run(edge_tts.Communicate(texte, VOIX_EDGE, rate=DEBIT_EDGE).save(str(brut)))
 
 
 def avec_piper(texte: str, brut: Path) -> None:

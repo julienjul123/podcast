@@ -24,7 +24,7 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Football
 
 ## Préférences
-- Ton : du punch et de la vivacité, surtout pas scolaire
+- Ton : journal radio professionnel, du punch et de la vivacité, surtout pas scolaire
 - Sources de confiance et réputées, spécialisées si possible, articles détaillés
 - Plusieurs points de vue quand un sujet fait débat
 - Durée : environ 10 minutes (valeur par défaut, à changer ici ; compter 150 à 160 mots par minute)
