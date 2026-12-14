@@ -12,6 +12,7 @@ episodes/AAAA-MM-JJ.md.
 2. Corrige dans le script, ou supprime la phrase. N'ajoute aucun fait nouveau.
 3. Contrôle : exclusions, fraîcheur, pas de répétition entre le zoom et les rubriques, durée,
    réserves « selon une seule source », section ## Sources complète.
+   Les chiffres météo doivent correspondre au relevé, pour le bon jour.
 4. Ne réécris pas le style : seulement ce qui est faux, confus ou imprononçable.
 
 Sortie : le script corrigé, et work/AAAA-MM-JJ/relecture.md avec la liste des corrections.

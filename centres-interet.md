@@ -7,6 +7,8 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Glisse et sports extrêmes, dans l'esprit d'« Actu Ride » de Riding Zone : freeski, snowboard,
   freeride, surf, skate, BMX, VTT, exploits et premières (les chutes graves sans complaisance)
 - Les autres actualités sportives marquantes (toujours sans football)
+- Bricolage et hacking, logiciel et matériel : électronique, Arduino, Raspberry Pi, ESP32, impression 3D,
+  logiciels libres, détournements et réparations astucieuses
 - ESN et services numériques
 - Cybersécurité et intelligence artificielle
 - Montagne et neige : enneigement, stations, vie et environnement en altitude

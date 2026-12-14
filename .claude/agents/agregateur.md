@@ -17,5 +17,7 @@ work/AAAA-MM-JJ/collecte.md et les 3 derniers fichiers de episodes/.
 Propose aussi le sujet du zoom (avec sa matière détaillée) et prépare l'agenda sportif du jour
 (voir SKILLS.md, zoom-et-agenda).
 
+Garde la section « Météo » intacte et prépare `En Auvergne` (SKILLS.md, meteo-et-region).
+
 Sortie : work/AAAA-MM-JJ/dossier.md, classé par rubrique et par importance, avec les liens,
 puis la liste des sujets écartés.

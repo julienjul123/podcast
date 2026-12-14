@@ -62,12 +62,19 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Ski nordique, Nordic Mag : https://www.nordicmag.info/feed/
 
 - Auvergne, 7 Jours à Clermont : https://www.7joursaclermont.fr/feed/
-- Auvergne, Le Semeur Hebdo : https://www.lesemeurhebdo.com/feed/
-- Auvergne, Clermont Infos 63 : https://www.clermontinfos63.fr/feed/
-- Auvergne, Le Journal de l'éco : https://www.lejournaldeleco.fr/feed/
+
+- Bricolage et hacking, Hackaday : https://hackaday.com/blog/feed/
+- Bricolage et hacking, Korben : https://korben.info/feed
+- Bricolage, CNX Software (cartes et matériel) : https://www.cnx-software.com/feed/
+- Bricolage, MiniMachines : https://www.minimachines.net/feed
+- Bricolage, Framboise 314 (Raspberry Pi) : https://www.framboise314.fr/feed/
+- Bricolage, Arduino Blog : https://blog.arduino.cc/feed/
+- Bricolage, Raspberry Pi : https://www.raspberrypi.com/news/feed/
+- Bricolage, Jeff Geerling : https://www.jeffgeerling.com/blog.xml
 
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
 20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,
 RTS (flux), ski-nordique (flux), Ski-Chrono, Le Média Positif, ONU Info
 Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalnews.com
+- Le Semeur Hebdo (adresse introuvable), Clermont Infos 63 (pas de flux, 404), Le Journal de l'éco (refus robots.txt)

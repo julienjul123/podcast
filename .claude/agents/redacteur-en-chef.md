@@ -16,5 +16,7 @@ Lis CLAUDE.md, centres-interet.md, SKILLS.md (section rediger-episode) et work/A
 
 Chaque épisode contient `## Le zoom` et `## L'agenda du jour` (SKILLS.md, zoom-et-agenda).
 
+Écris aussi `## La météo` et `## En Auvergne` (SKILLS.md, meteo-et-region).
+
 Sortie : episodes/AAAA-MM-JJ.md, à la durée fixée dans centres-interet.md, titre `# Le Brief, <date>`,
 rubriques en `##`, ouverture et fin courtes, puis `## Sources` avec les liens.

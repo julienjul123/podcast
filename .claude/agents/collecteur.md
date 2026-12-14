@@ -12,6 +12,8 @@ sources/flux-rss.md et sources/candidats.md.
    Garde les articles dans la fenêtre de fraîcheur. Récupère large, le tri vient après.
    Ouvre un article seulement si l'outil l'accepte, sinon approfondis avec WebSearch.
 2. Complète par recherche web les rubriques pauvres (ski alpin chaque jour).
+   Cherche chaque jour du bricolage et du hacking logiciel et matériel, et l'actu des Combrailles
+   et du Puy-de-Dôme. Recopie telle quelle la section « Météo » du relevé dans collecte.md.
 3. Vérifie si tu peux récupérer d'autres sources : teste 2 à 3 nouveaux flux ou sites reconnus,
    en priorité pour les rubriques les plus faibles, et retente une fois les candidats en cours.
    Note chaque essai (réussi ou non) dans sources/candidats.md.
