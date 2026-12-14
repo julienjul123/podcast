@@ -42,3 +42,11 @@ def test_extraire_garde_les_recents_seulement():
     assert [a["titre"] for a in articles] == ["neuf"]
     assert articles[0]["lien"] == "https://a.fr/neuf"
     assert len(articles[0]["resume"]) <= 501
+
+
+def test_un_chapeau_maigre_est_complete_par_le_debut_de_la_page():
+    from collecter_flux import debut_article
+
+    page = "<nav><p>Menu</p></nav><p>Court.</p><p>" + "Le skieur remporte la course devant deux rivaux. " * 20 + "</p>"
+    extrait = debut_article(page)
+    assert extrait.startswith("Le skieur") and len(extrait) <= 501 and "Menu" not in extrait

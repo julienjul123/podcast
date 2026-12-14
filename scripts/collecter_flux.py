@@ -1,6 +1,7 @@
 """Lit les flux RSS de sources/flux-rss.md, comme un lecteur RSS, et écrit un relevé.
 
 Usage : python scripts/collecter_flux.py DOSSIER_SORTIE
+Quand un chapeau est trop maigre, lit le début de la page de l'article (extrait court : le relevé est public).
 Un site qui refuse (robots.txt, 401, 403, 429) n'est pas retenté ni contourné.
 """
 import calendar
@@ -9,7 +10,7 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 from urllib.robotparser import RobotFileParser
 
 import feedparser
@@ -20,6 +21,8 @@ from meteo import releve_meteo
 AGENT = "LeBriefPersonnel/1.0 (lecteur RSS personnel)"
 HEURES = 76  # couvre le week-end
 MAX_PAR_FLUX = 25
+CHAPEAU_MAIGRE = 200  # en dessous, on va lire la page
+MAX_PAGES = 120
 
 
 def lire_liste(markdown: str) -> list[tuple[str, str]]:
@@ -60,6 +63,45 @@ def extraire(contenu: bytes, maintenant: datetime) -> list[dict]:
     return articles[:MAX_PAR_FLUX]
 
 
+def debut_article(page: str) -> str:
+    """Premiers vrais paragraphes d'une page, 500 caractères au plus."""
+    page = re.sub(r"(?is)<(script|style|nav|header|footer|aside|form)\b.*?</\1>", " ", page)
+    paragraphes = (nettoyer(p, 2000) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", page))
+    return nettoyer(" ".join(p for p in paragraphes if len(p) > 60))
+
+
+def domaines_ecartes(markdown: str) -> set[str]:
+    partie = markdown.partition("## Écartés")[2]
+    return set(re.findall(r"\b((?:[a-z0-9-]+\.)+[a-z]{2,})\b", partie))
+
+
+def completer(articles: list[dict], ecartes: set[str], refuses: set[str]) -> int:
+    """Complète les chapeaux maigres ; un domaine qui refuse n'est plus sollicité."""
+    lues = 0
+    for a in articles:
+        hote = urlparse(a["lien"]).hostname or ""
+        if len(a["resume"]) >= CHAPEAU_MAIGRE or not hote or hote in refuses:
+            continue
+        if any(hote == d or hote.endswith("." + d) for d in ecartes):
+            continue
+        try:
+            if not robots_autorise(a["lien"]):
+                refuses.add(hote)
+                continue
+            r = requests.get(a["lien"], headers={"User-Agent": AGENT}, timeout=20)
+            if r.status_code in (401, 403, 429):
+                refuses.add(hote)
+                continue
+            r.raise_for_status()
+        except requests.RequestException:
+            continue
+        lues += 1
+        extrait = debut_article(r.text)
+        if len(extrait) > len(a["resume"]):
+            a["resume"] = extrait
+    return lues
+
+
 def robots_autorise(url: str) -> bool:
     r = requests.get(urljoin(url, "/robots.txt"), headers={"User-Agent": AGENT}, timeout=20)
     if r.status_code in (401, 403, 429) or r.status_code >= 500:
@@ -74,7 +116,9 @@ def robots_autorise(url: str) -> bool:
 def collecter(liste: Path, sortie: Path) -> int:
     maintenant = datetime.now(timezone.utc)
     blocs, etats, total = [], [], 0
-    for rubrique, url in lire_liste(liste.read_text(encoding="utf-8")):
+    markdown = liste.read_text(encoding="utf-8")
+    ecartes, refuses, pages = domaines_ecartes(markdown), set(), 0
+    for rubrique, url in lire_liste(markdown):
         try:
             if not robots_autorise(url):
                 raise PermissionError("refusé par le site (robots.txt)")
@@ -86,6 +130,8 @@ def collecter(liste: Path, sortie: Path) -> int:
             continue
         etats.append(f"- OK {url} : {len(articles)} article(s) récent(s)")
         total += len(articles)
+        if pages < MAX_PAGES:
+            pages += completer(articles[:8], ecartes, refuses)
         for a in articles:
             blocs.append(
                 f"### [{rubrique}] {a['titre']}\n{a['date']:%Y-%m-%d %H:%M} UTC, {a['lien']}\n{a['resume']}\n"

@@ -42,7 +42,7 @@ def test_sections_une_par_rubrique_sans_sources():
     from generer_mp3 import sections
 
     md = "# Le Brief\n\n## Ouverture\nSalut.\n\n## Ski\nNeige.\n\n## Sources\n- x\n"
-    assert sections(md) == [("Ouverture", "Le Brief.\n\nOuverture.\nSalut."), ("Ski", "Ski.\nNeige.")]
+    assert sections(md) == [("Ouverture", "Ouverture.\nSalut."), ("Ski", "Ski.\nNeige.")]
 
 
 def test_mp3_avec_un_chapitre_par_rubrique(tmp_path):
@@ -110,3 +110,16 @@ def test_une_semaine_d_episodes_gardee(tmp_path):
         (tmp_path / f"2026-12-{jour:02d}.mp3").write_bytes(b"x")
     elaguer(tmp_path)
     assert [m.stem for m in episodes(tmp_path)] == [f"2026-12-{j:02d}" for j in range(9, 2, -1)]
+
+
+def test_le_nom_du_podcast_n_est_pas_lu_au_debut():
+    from generer_mp3 import sections
+
+    lu = sections("# Le Brief, lundi\n\n## Ouverture\nNous sommes lundi.\n\n## Ski\nDeux podiums.\n")
+    assert "Le Brief" not in lu[0][1] and lu[0][1].startswith("Ouverture.")
+
+
+def test_l_intonation_change_d_un_paragraphe_a_l_autre():
+    from generer_mp3 import prosodie
+
+    assert prosodie(0) != prosodie(1) != prosodie(2)

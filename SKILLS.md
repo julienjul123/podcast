@@ -13,6 +13,8 @@ Piège : certaines copies de flux datent de plusieurs semaines, toujours lire la
 Piège (exécution automatique) : WebFetch demande une autorisation pour une adresse qui n'a pas été vue
 dans une recherche (PROVENANCE_REQUIRED) et personne n'est là pour répondre. Ne pas retenter ni
 contourner ; d'où la collecte par GitHub.
+Scraping (autorisé par l'utilisateur) : le relevé complète les chapeaux maigres avec le début de la page,
+extrait court car le dépôt est public. Ne jamais y publier d'article entier, ni lire un site écarté ou refusé.
 Piège : la recherche remonte vite les courses de la saison précédente, toujours vérifier l'année.
 
 ## chercher-des-sources
@@ -45,7 +47,8 @@ non expliqués. Titres `##` par rubrique, liste des liens sous `## Sources` (non
 
 Le style : un journal radio d'information. Posé, précis, vivant par l'écriture et non par l'enthousiasme.
 Pas de point d'exclamation, pas d'exclamations (« Énorme. », « Magnifique. »), pas de blagues appuyées.
-- Ouverture par les gros titres : 3 ou 4 annonces courtes.
+- Ouverture par la date puis les gros titres : 3 ou 4 annonces courtes. Ne pas nommer le podcast.
+- Pour que la voix ne sonne pas plate : paragraphes courts, phrases de longueurs variées, relances brèves.
 - Le fait ou le chiffre d'abord, l'explication ensuite. Verbes d'action, présent.
 - Phrases nominales et question suivie de sa réponse permises, avec modération.
 - Sujet important : des phrases plus longues, qui expliquent et relient les faits.
@@ -88,7 +91,7 @@ s'y trouve pas ; contrôler exclusions, durée et section Sources.
 
 ## mp3-et-flux
 Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml). Compter 3 à 5 min.
-- Voix : une seule, edge-tts `fr-FR-DeniseNeural`, débit +5 %. Secours : Piper (français). Normalisation
+- Voix : une seule, edge-tts `fr-FR-DeniseNeural`, débit +5 %, avec une intonation qui varie d'un paragraphe à l'autre (`prosodie`). Secours : Piper (français). Normalisation
   ffmpeg à -16 LUFS.
 - Piège : ne pas reprendre Qwen3-TTS avec ses voix intégrées (aucune n'est française) : accent anglais
   refusé par l'auditeur. Pour toute nouvelle voix, exiger une voix native française.

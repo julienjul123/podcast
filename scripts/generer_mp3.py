@@ -40,17 +40,38 @@ def sections(markdown: str) -> list[tuple[str, str]]:
     entete, *blocs = re.split(r"(?m)^(?=## )", corps)
     if not blocs:
         return [("Épisode", texte_a_lire(corps))]
-    blocs[0] = entete + blocs[0]
+    # Le titre « # » (nom du podcast) n'est pas lu.
+    blocs[0] = re.sub(r"(?m)^# .*$", "", entete) + blocs[0]
     return [
         (re.search(r"(?m)^## +(.+)$", bloc).group(1).strip(), texte_a_lire(bloc))
         for bloc in blocs
     ]
 
 
+def prosodie(rang: int) -> tuple[str, str]:
+    """(débit, hauteur) du paragraphe : la voix relance en tête de rubrique puis varie."""
+    base = int(DEBIT_EDGE.rstrip("%"))
+    ecart, hauteur = (4, 6) if rang == 0 else ((-1, -2) if rang % 2 else (2, 2))
+    return f"{base + ecart:+d}%", f"{hauteur:+d}Hz"
+
+
 def avec_edge(texte: str, brut: Path) -> None:
     import edge_tts
 
-    asyncio.run(edge_tts.Communicate(texte, VOIX_EDGE, rate=DEBIT_EDGE).save(str(brut)))
+    async def lire() -> None:
+        paragraphes = [p for p in texte.split("\n") if p.strip()]
+        # Un titre seul reste avec le paragraphe suivant.
+        if len(paragraphes) > 1 and len(paragraphes[0]) < 40:
+            paragraphes[:2] = [f"{paragraphes[0]}\n{paragraphes[1]}"]
+        with brut.open("wb") as sortie:
+            for rang, paragraphe in enumerate(paragraphes):
+                debit, hauteur = prosodie(rang)
+                voix = edge_tts.Communicate(paragraphe, VOIX_EDGE, rate=debit, pitch=hauteur)
+                async for morceau in voix.stream():
+                    if morceau["type"] == "audio":
+                        sortie.write(morceau["data"])
+
+    asyncio.run(lire())
 
 
 def avec_piper(texte: str, brut: Path) -> None:
