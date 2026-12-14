@@ -30,7 +30,7 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - L'agenda du jour : le sport à suivre (ski, handball, glisse), avec heure de Paris et chaîne
 
 ## Préférences
-- Ton : journal radio professionnel, du punch et de la vivacité, surtout pas scolaire
+- Ton : comme les infos à la radio, posé et vivant, ni scolaire ni jovial
 - Sources de confiance et réputées, spécialisées si possible, articles détaillés
 - Plusieurs points de vue quand un sujet fait débat
 - Durée : environ 15 minutes (à changer ici ; compter 150 à 160 mots par minute, soit à peu près 2300 mots)

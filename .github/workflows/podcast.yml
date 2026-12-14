@@ -8,7 +8,33 @@ permissions:
 concurrency:
   group: podcast
 jobs:
+  voix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        partie: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y sox || { sudo apt-get update || true; sudo apt-get install -y sox; }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile
+      - name: Lire les rubriques de cette partie
+        run: |
+          dernier=$(ls episodes/????-??-??.md | sort | tail -1)
+          python scripts/synthese_qwen.py "$dernier" parties ${{ matrix.partie }} 8
+      - uses: actions/cache/save@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-${{ matrix.partie }}
   mp3:
+    needs: voix
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -28,7 +54,41 @@ jobs:
           if git fetch --depth=1 origin gh-pages; then
             git archive FETCH_HEAD | tar -x -C site
           fi
+      - uses: actions/cache/restore@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-0
+      - uses: actions/cache/restore@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-1
+      - uses: actions/cache/restore@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-2
+      - uses: actions/cache/restore@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-3
+      - uses: actions/cache/restore@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-4
+      - uses: actions/cache/restore@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-5
+      - uses: actions/cache/restore@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-6
+      - uses: actions/cache/restore@v4
+        with:
+          path: parties
+          key: parties-${{ github.run_id }}-7
       - name: Générer le MP3 du dernier épisode
+        env:
+          DOSSIER_PARTIES: parties
         run: |
           dernier=$(ls episodes/????-??-??.md | sort | tail -1)
           python scripts/generer_mp3.py "$dernier" "site/$(basename "$dernier" .md).mp3"

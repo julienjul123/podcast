@@ -66,3 +66,20 @@ def test_mp3_avec_un_chapitre_par_rubrique(tmp_path):
     assert [c["tags"]["title"] for c in infos["chapters"]] == ["Ouverture", "Ski = neige"]
     assert round(float(infos["chapters"][1]["start_time"])) == 1
     assert round(float(infos["chapters"][1]["end_time"])) == 3
+
+
+def test_repartir_couvre_tout_et_equilibre():
+    from synthese_qwen import repartir
+
+    lots = repartir([10, 100, 10, 10, 60, 10], 3)
+    assert sorted(i for lot in lots for i in lot) == [0, 1, 2, 3, 4, 5]
+    assert lots[0] == [1]
+
+
+def test_decouper_en_blocs_courts_sans_perdre_de_texte():
+    from synthese_qwen import decouper
+
+    texte = "Une phrase. " * 60 + "\nDernière."
+    blocs = decouper(texte, 200)
+    assert all(len(b) <= 200 for b in blocs)
+    assert " ".join(blocs).split() == texte.split()

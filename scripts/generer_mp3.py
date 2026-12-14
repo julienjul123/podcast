@@ -1,12 +1,13 @@
 """Transforme un script d'épisode (Markdown) en MP3.
 
-Voix principale : edge-tts (voix neuronale Microsoft, service non officiel).
-Secours : Piper (local au serveur, modèle fr_FR-siwis-medium, CC-BY 4.0).
+Voix principale : Qwen3-TTS, calculée à part par synthese_qwen.py (DOSSIER_PARTIES).
+Secours : edge-tts (service Microsoft non officiel), puis Piper (local au serveur, modèle fr_FR-siwis-medium, CC-BY 4.0).
 Usage : python scripts/generer_mp3.py episodes/AAAA-MM-JJ.md sortie.mp3
 """
 import asyncio
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -115,6 +116,13 @@ def edge_verifie(texte: str, brut: Path) -> None:
 
 def generer(source: Path, sortie: Path) -> str:
     rubriques = sections(source.read_text(encoding="utf-8"))
+    parties = os.environ.get("DOSSIER_PARTIES")
+    if parties:
+        sons = {texte: Path(parties) / f"{i:02d}.wav" for i, (_, texte) in enumerate(rubriques)}
+        if all(son.exists() for son in sons.values()):
+            assembler(rubriques, lambda texte, brut: shutil.copy(sons[texte], brut), ".wav", sortie)
+            return "qwen3"
+        print("::warning::voix Qwen3 incomplète, secours edge-tts")
     try:
         assembler(rubriques, edge_verifie, ".mp3", sortie)
         return "edge-tts"

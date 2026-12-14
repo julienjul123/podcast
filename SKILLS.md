@@ -27,22 +27,14 @@ Quand : étape 3, agent redacteur-en-chef.
 Texte fait pour être entendu : phrases courtes, chiffres arrondis, pas de parenthèses ni de sigles
 non expliqués. Titres `##` par rubrique, liste des liens sous `## Sources` (non lue à voix haute).
 
-Le style : une matinale de radio qui a de l'allure, pas un exposé.
-- Ouvrir chaque sujet par le fait le plus fort ou une image, pas par « Passons à » ni « En économie ».
-- Alterner phrases très courtes et phrases plus longues ; verbes d'action, présent.
-- Des transitions qui rebondissent d'un sujet à l'autre, une pointe d'humour quand le sujet s'y prête
-  (jamais sur un drame, un mort ou un blessé).
-- Bannir « à noter », « il faut savoir que », « pour toi ça veut dire quoi » répété, les listes de résultats.
-- Le punch vient du rythme et du choix, jamais d'un fait gonflé ou inventé.
-
-Écrire comme un journal radio professionnel (modèle : episodes/2026-12-14.md) :
-- Ouverture par les gros titres : 3 ou 4 annonces très courtes.
-- Un lancement par sujet, qui claque : « Alerte rouge chez Microsoft ! », « BP tourne le dos à la mer du Nord. »
-- Phrases nominales permises : « Côté dames, direction Beaver Creek. » ; question puis réponse : « La cause ? Inconnue. »
-- Le chiffre ou le résultat d'abord, l'explication ensuite.
-- Sujet important : on a le droit à des phrases plus longues, qui expliquent et relient les faits ;
-  les formules courtes restent pour les lancements et les brèves.
-- On s'adresse à « vous » dans les conseils, comme à l'antenne.
+Le style : un journal radio d'information. Posé, précis, vivant par l'écriture et non par l'enthousiasme.
+Pas de point d'exclamation, pas d'exclamations (« Énorme. », « Magnifique. »), pas de blagues appuyées.
+- Ouverture par les gros titres : 3 ou 4 annonces courtes.
+- Le fait ou le chiffre d'abord, l'explication ensuite. Verbes d'action, présent.
+- Phrases nominales et question suivie de sa réponse permises, avec modération.
+- Sujet important : des phrases plus longues, qui expliquent et relient les faits.
+- On s'adresse à « vous » dans les conseils. Ne jamais gonfler ni inventer un fait.
+- Modèle : episodes/2026-12-14.md.
 
 ## zoom-et-agenda
 Quand : agrégateur puis rédacteur, à chaque épisode.
@@ -57,9 +49,9 @@ Comparer chaque nom, chiffre, date et résultat du script au dossier ; corriger 
 s'y trouve pas ; contrôler exclusions, durée et section Sources.
 
 ## mp3-et-flux
-Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml).
-- scripts/generer_mp3.py : edge-tts (fr-FR-HenriNeural), secours Piper (fr_FR-siwis-medium,
-  modèle téléchargé par le serveur GitHub, données CC-BY 4.0), normalisation ffmpeg à -16 LUFS.
+Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml). Compter 20 à 30 min.
+- Voix : Qwen3-TTS (scripts/synthese_qwen.py, réglages dans scripts/voix.json : locuteur et consigne
+  de ton), réparti sur 8 machines. Secours : edge-tts, puis Piper. Normalisation ffmpeg à -16 LUFS.
 - Un chapitre MP3 par titre `##` (visibles dans AntennaPod) : garder des titres courts.
 - scripts/publier_flux.py : garde 14 épisodes et écrit feed.xml.
 - Tests : `python -m pytest -q`.
