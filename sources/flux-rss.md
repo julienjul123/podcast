@@ -115,3 +115,4 @@ Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalne
 - Le Semeur Hebdo (adresse introuvable), Clermont Infos 63 (pas de flux, 404), Le Journal de l'éco (refus robots.txt)
 - Course au Large et Figaro Nautisme (403), Voiles et Voiliers (refus robots.txt), ActuNautique (ne répond pas)
 - Pinkbike (refus robots.txt)
+- World Surf League, worldsurfleague.com (refus robots.txt)
