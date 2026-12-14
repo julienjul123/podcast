@@ -83,3 +83,13 @@ def test_decouper_en_blocs_courts_sans_perdre_de_texte():
     blocs = decouper(texte, 200)
     assert all(len(b) <= 200 for b in blocs)
     assert " ".join(blocs).split() == texte.split()
+
+
+def test_meteo_une_ligne_lisible():
+    from meteo import ligne
+
+    jour = {"time": ["2026-12-15"], "weather_code": [73], "temperature_2m_min": [-3.0],
+            "temperature_2m_max": [1.5], "precipitation_sum": [None], "snowfall_sum": [4.2],
+            "wind_gusts_10m_max": [50]}
+    assert ligne("Giat", jour, 0) == (
+        "- Giat, 2026-12-15 : neige, de -3 °C à 1.5 °C, pluie ?, neige 4.2 cm, rafales 50 km/h")

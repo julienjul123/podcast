@@ -43,6 +43,13 @@ Quand : agrégateur puis rédacteur, à chaque épisode.
 - Agenda (`## L'agenda du jour`, juste avant la fin) : rencontres et courses du jour, heure de Paris,
   chaîne. Vérifier la date et l'année. Heure ou chaîne non vérifiée : ne pas la donner.
 
+## meteo-et-region
+Quand : chaque épisode. La météo vient du relevé (section « Météo », Open-Meteo, modèles Météo-France).
+- `## La météo` : la France en 3 ou 4 phrases par grandes zones, puis les Combrailles (températures,
+  neige, vent). Donner le jour de l'épisode. Aucune vigilance officielle n'est collectée : ne pas en inventer.
+- `## En Auvergne` : actus des Combrailles et du Puy-de-Dôme, même exigences de vérification.
+- Citer « Open-Meteo, données Météo-France » dans les Sources.
+
 ## relire
 Quand : étape 4, agent relecteur, avant publication.
 Comparer chaque nom, chiffre, date et résultat du script au dossier ; corriger ou supprimer ce qui ne

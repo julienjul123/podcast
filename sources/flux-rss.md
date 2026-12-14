@@ -61,6 +61,11 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Montagne, Altitude News : https://www.altitude.news/feed/
 - Ski nordique, Nordic Mag : https://www.nordicmag.info/feed/
 
+- Auvergne, 7 Jours à Clermont : https://www.7joursaclermont.fr/feed/
+- Auvergne, Le Semeur Hebdo : https://www.lesemeurhebdo.com/feed/
+- Auvergne, Clermont Infos 63 : https://www.clermontinfos63.fr/feed/
+- Auvergne, Le Journal de l'éco : https://www.lejournaldeleco.fr/feed/
+
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
 20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,
