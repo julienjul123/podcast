@@ -14,6 +14,7 @@ Lis CLAUDE.md, centres-interet.md, SKILLS.md (section rediger-episode) et work/A
 - Tu n'ajoutes aucun fait absent du dossier. Un doute : vérifie le lien ou coupe.
 - Ton d'un journal radio : posé, précis, sans exclamations. Applique « Le style » de SKILLS.md (rediger-episode).
 
+Suis l'ordre et les transitions de SKILLS.md (plan-de-l-episode).
 Chaque épisode contient `## Le zoom` et `## L'agenda du jour` (SKILLS.md, zoom-et-agenda).
 
 Écris aussi `## La météo` et `## En Auvergne` (SKILLS.md, meteo-et-region).

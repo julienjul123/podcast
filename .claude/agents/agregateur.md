@@ -19,5 +19,7 @@ Propose aussi le sujet du zoom (avec sa matière détaillée) et prépare l'agen
 
 Garde la section « Météo » intacte et prépare `En Auvergne` (SKILLS.md, meteo-et-region).
 
+Classe le dossier par familles, dans l'ordre de SKILLS.md (plan-de-l-episode).
+
 Sortie : work/AAAA-MM-JJ/dossier.md, classé par rubrique et par importance, avec les liens,
 puis la liste des sujets écartés.

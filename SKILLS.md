@@ -42,6 +42,21 @@ Pas de point d'exclamation, pas d'exclamations (« Énorme. », « Magnifique. �
 - On s'adresse à « vous » dans les conseils. Ne jamais gonfler ni inventer un fait.
 - Modèle : episodes/2026-12-14.md.
 
+## plan-de-l-episode
+Quand : agrégateur (classement) puis rédacteur, à chaque épisode. Toujours cet ordre, par familles :
+1. Ouverture : les gros titres, dans l'ordre où ils seront traités.
+2. Sport : ski (biathlon, alpin, fond), handball, courses auto, voile, glisse et montagne.
+3. Le zoom (pause au milieu de l'épisode).
+4. Tech : cyber et IA, numérique et ESN, bricolage et hacking.
+5. Sciences : sciences, santé, environnement, espace.
+6. Monde : actualité mondiale, économie, défense, aviation.
+7. Près de chez vous : La météo, puis En Auvergne.
+8. Bonnes nouvelles, L'agenda du jour, À demain.
+- Un titre `##` court par rubrique. Ne pas faire d'allers-retours d'une famille à l'autre.
+- À chaque changement de famille, une phrase de transition qui fait le lien (« Des pistes à l'atelier »,
+  « On lève maintenant les yeux »), sobre, sans formule répétée d'un jour à l'autre.
+- Dans une famille, le plus important d'abord. Une rubrique sans actu solide saute : pas de remplissage.
+
 ## zoom-et-agenda
 Quand : agrégateur puis rédacteur, à chaque épisode.
 - Zoom (`## Le zoom`, environ 450 mots) : le sujet le plus riche du jour, avec contexte, enjeux, points de vue
