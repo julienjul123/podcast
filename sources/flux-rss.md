@@ -76,5 +76,5 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
 20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,
 RTS (flux), ski-nordique (flux), Ski-Chrono, Le Média Positif, ONU Info
-Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalnews.com
+Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalnews.com, france3-regions.franceinfo.fr (Clermont-Ferrand)
 - Le Semeur Hebdo (adresse introuvable), Clermont Infos 63 (pas de flux, 404), Le Journal de l'éco (refus robots.txt)
