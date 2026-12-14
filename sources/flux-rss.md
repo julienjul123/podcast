@@ -89,7 +89,6 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 
 - Sciences, CNRS Le Journal : https://lejournal.cnrs.fr/rss
 - Sciences, Sciences et Avenir : https://www.sciencesetavenir.fr/rss.xml
-- Sciences, Pour la Science : https://www.pourlascience.fr/rss/all.xml
 - Sciences, Inserm (santé, recherche) : https://presse.inserm.fr/feed/
 - Sciences, Nature (anglais) : https://www.nature.com/nature.rss
 - Sciences, Phys.org (anglais) : https://phys.org/rss-feed/
