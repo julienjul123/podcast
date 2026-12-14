@@ -55,13 +55,17 @@ Pas de point d'exclamation, pas d'exclamations (« Énorme. », « Magnifique. �
 - Le fait ou le chiffre d'abord, l'explication ensuite. Verbes d'action, présent.
 - Phrases nominales et question suivie de sa réponse permises, avec modération.
 - Sujet important : des phrases plus longues, qui expliquent et relient les faits.
+- Développer quand la compréhension l'exige : dire en une ou deux phrases ce qu'est une épreuve, un
+  format de qualification, un terme technique ou pourquoi le résultat compte.
+- « Ouverture » est un chapitre du MP3 mais le mot n'est pas prononcé (generer_mp3.py).
 - On s'adresse à « vous » dans les conseils. Ne jamais gonfler ni inventer un fait.
 - Modèle : episodes/2026-12-14.md.
 
 ## plan-de-l-episode
 Quand : agrégateur (classement) puis rédacteur, à chaque épisode. Toujours cet ordre, par familles :
 1. Ouverture : les gros titres, dans l'ordre où ils seront traités.
-2. Sport : ski (biathlon, alpin, fond), handball, courses auto, voile, glisse et montagne.
+2. Sport (environ 40 % de l'épisode) : ski (biathlon, alpin, fond), handball, autres sports
+   marquants (rugby, athlétisme, tennis, cyclisme, etc.), courses auto, voile, glisse et montagne.
 3. Le zoom (pause au milieu de l'épisode).
 4. Tech : cyber et IA, numérique et ESN, bricolage et hacking.
 5. Sciences : sciences, santé, environnement, espace.

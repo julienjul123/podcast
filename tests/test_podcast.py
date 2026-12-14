@@ -42,7 +42,7 @@ def test_sections_une_par_rubrique_sans_sources():
     from generer_mp3 import sections
 
     md = "# Le Brief\n\n## Ouverture\nSalut.\n\n## Ski\nNeige.\n\n## Sources\n- x\n"
-    assert sections(md) == [("Ouverture", "Ouverture.\nSalut."), ("Ski", "Ski.\nNeige.")]
+    assert sections(md) == [("Ouverture", "Salut."), ("Ski", "Ski.\nNeige.")]
 
 
 def test_mp3_avec_un_chapitre_par_rubrique(tmp_path):
@@ -116,10 +116,15 @@ def test_le_nom_du_podcast_n_est_pas_lu_au_debut():
     from generer_mp3 import sections
 
     lu = sections("# Le Brief, lundi\n\n## Ouverture\nNous sommes lundi.\n\n## Ski\nDeux podiums.\n")
-    assert "Le Brief" not in lu[0][1] and lu[0][1].startswith("Ouverture.")
+    assert "Le Brief" not in lu[0][1] and lu[0][1].startswith("Nous sommes")
 
 
 def test_l_intonation_change_d_un_paragraphe_a_l_autre():
     from generer_mp3 import prosodie
 
     assert prosodie(0) != prosodie(1) != prosodie(2)
+
+
+def test_l_intonation_a_au_moins_cinq_nuances():
+    from generer_mp3 import prosodie
+    assert len({prosodie(rang) for rang in range(6)}) >= 5

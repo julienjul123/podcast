@@ -18,6 +18,10 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Cybersécurité et intelligence artificielle
 - Montagne et neige : enneigement, stations, vie et environnement en altitude
 
+## Accent de l'épisode : le sport
+- Le sport est la partie la plus fournie (environ 40 % de l'épisode) et couvre toute l'actualité
+  sportive marquante : rugby, athlétisme, tennis, cyclisme, basket, natation, judo, etc. Sans football.
+
 ## Aussi
 - Tech et nouvelles technologies
 - Économie

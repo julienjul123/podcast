@@ -12,6 +12,8 @@ sources/flux-rss.md et sources/candidats.md.
    Garde les articles dans la fenêtre de fraîcheur. Récupère large, le tri vient après.
    Ouvre un article seulement si l'outil l'accepte, sinon approfondis avec WebSearch.
 2. Complète par recherche web les rubriques pauvres (ski alpin, courses de bateaux et courses auto chaque jour).
+   Chaque jour aussi, les résultats marquants des autres sports hors football (rugby, athlétisme,
+   tennis, cyclisme, basket, natation, judo...).
    Cherche chaque jour du bricolage et du hacking logiciel et matériel, et l'actu des Combrailles
    et du Puy-de-Dôme. Recopie telle quelle la section « Météo » du relevé dans collecte.md.
 3. Vérifie si tu peux récupérer d'autres sources : teste 2 à 3 nouveaux flux ou sites reconnus,

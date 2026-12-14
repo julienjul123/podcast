@@ -43,16 +43,25 @@ def sections(markdown: str) -> list[tuple[str, str]]:
         return [("Épisode", texte_a_lire(corps))]
     # Le titre « # » (nom du podcast) n'est pas lu.
     blocs[0] = re.sub(r"(?m)^# .*$", "", entete) + blocs[0]
-    return [
-        (re.search(r"(?m)^## +(.+)$", bloc).group(1).strip(), texte_a_lire(bloc))
-        for bloc in blocs
-    ]
+    rubriques = []
+    for bloc in blocs:
+        titre = re.search(r"(?m)^## +(.+)$", bloc).group(1).strip()
+        # « Ouverture » reste un chapitre, mais le mot n'est pas dit.
+        if titre == "Ouverture":
+            bloc = re.sub(r"(?m)^## +Ouverture *$", "", bloc)
+        rubriques.append((titre, texte_a_lire(bloc)))
+    return rubriques
+
+
+# (écart de débit en %, écart de hauteur en Hz) : attaque de rubrique, puis relances variées.
+ATTAQUE = (5, 9)
+NUANCES = [(-3, -5), (3, 4), (-1, -1), (4, 6), (-4, -3)]
 
 
 def prosodie(rang: int) -> tuple[str, str]:
     """(débit, hauteur) du paragraphe : la voix relance en tête de rubrique puis varie."""
     base = int(DEBIT_EDGE.rstrip("%"))
-    ecart, hauteur = (4, 6) if rang == 0 else ((-1, -2) if rang % 2 else (2, 2))
+    ecart, hauteur = ATTAQUE if rang == 0 else NUANCES[(rang - 1) % len(NUANCES)]
     return f"{base + ecart:+d}%", f"{hauteur + GRAVE_EDGE:+d}Hz"
 
 
