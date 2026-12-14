@@ -42,6 +42,7 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 
 ## Préférences
 - Ton : comme les infos à la radio, posé et vivant, ni scolaire ni jovial
-- Sources de confiance et réputées, spécialisées si possible, articles détaillés
+- Sources de confiance et réputées, spécialisées plutôt que généralistes, articles détaillés
+- Chaque jour, de nouvelles recherches sur des sujets connexes, avec ajout des bonnes sources
 - Plusieurs points de vue quand un sujet fait débat
 - Durée : environ 15 minutes (à changer ici ; la voix lit environ 160 mots par minute, soit à peu près 2350 mots)

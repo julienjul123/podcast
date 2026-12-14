@@ -21,5 +21,7 @@ Garde la section « Météo » intacte et prépare `En Auvergne` (SKILLS.md, met
 
 Classe le dossier par familles, dans l'ordre de SKILLS.md (plan-de-l-episode).
 
+À fiabilité égale, appuie-toi sur la source spécialisée ; le généraliste sert à recouper.
+
 Sortie : work/AAAA-MM-JJ/dossier.md, classé par rubrique et par importance, avec les liens,
 puis la liste des sujets écartés.

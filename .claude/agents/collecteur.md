@@ -17,6 +17,8 @@ sources/flux-rss.md et sources/candidats.md.
 3. Vérifie si tu peux récupérer d'autres sources : teste 2 à 3 nouveaux flux ou sites reconnus,
    en priorité pour les rubriques les plus faibles, et retente une fois les candidats en cours.
    Note chaque essai (réussi ou non) dans sources/candidats.md.
+   Fais aussi de nouvelles recherches sur des sujets connexes et ajoute les sources spécialisées
+   trouvées (SKILLS.md, chercher-des-sources) : préfère-les toujours aux généralistes.
 4. Un site refusé ou bloqué ne se contourne pas, et la liste « Écartés » ne se retente pas.
 
 Sortie : work/AAAA-MM-JJ/collecte.md. Par article : rubrique, titre, média, date, lien,

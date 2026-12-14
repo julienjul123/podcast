@@ -15,6 +15,16 @@ dans une recherche (PROVENANCE_REQUIRED) et personne n'est là pour répondre. N
 contourner ; d'où la collecte par GitHub.
 Piège : la recherche remonte vite les courses de la saison précédente, toujours vérifier l'année.
 
+## chercher-des-sources
+Quand : à chaque lancement, agent collecteur puis agrégateur.
+1. Chercher des sujets connexes aux centres d'intérêt (disciplines voisines, épreuves, technologies,
+   expéditions, clubs, laboratoires), en variant d'un jour à l'autre.
+2. Préférer la source spécialisée (fédération, organisateur, média de niche, laboratoire, blog d'expert)
+   au média généraliste, à fiabilité égale. Un généraliste sert surtout à recouper.
+3. Ajouter à sources/flux-rss.md les flux spécialisés trouvés (« À l'essai »), lus par GitHub au
+   relevé suivant ; noter chaque essai dans sources/candidats.md.
+4. Retirer un flux qui échoue ; un refus va dans « Écartés ».
+
 ## lancer-un-workflow
 Dans une session Claude, `gh workflow run` échoue (GraphQL indisponible). Utiliser l'API REST :
 `gh api -X POST repos/julienjul123/podcast/actions/workflows/<fichier>.yml/dispatches -f ref=main`,
