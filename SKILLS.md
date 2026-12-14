@@ -52,7 +52,7 @@ Quand : agrégateur puis rédacteur, à chaque épisode.
 ## meteo-et-region
 Quand : chaque épisode. La météo vient du relevé (section « Météo », Open-Meteo, modèles Météo-France).
 - `## La météo` : la France en 3 ou 4 phrases par grandes zones, puis les Combrailles (températures,
-  neige, vent). Donner le jour de l'épisode. Aucune vigilance officielle n'est collectée : ne pas en inventer.
+  neige, vent). Donner le jour de l'épisode. Ne pas parler de vigilance météo.
 - `## En Auvergne` : actus des Combrailles et du Puy-de-Dôme, même exigences de vérification.
 - Citer « Open-Meteo, données Météo-France » dans les Sources.
 
