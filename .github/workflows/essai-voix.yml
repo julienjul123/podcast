@@ -15,12 +15,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: command -v ffmpeg || { sudo apt-get update || true; sudo apt-get install -y ffmpeg; }
-      - run: sudo apt-get install -y espeak-ng || true
+      - run: sudo apt-get install -y espeak-ng sox || true
       - name: Générer les extraits (un environnement par moteur, un échec n'arrête pas les autres)
         run: |
-          for paire in "edge:edge-tts" "piper:piper-tts" "kokoro:kokoro soundfile" "pocket:pocket-tts scipy" "supertonic:supertonic"; do
+          # Moteurs à essayer (edge, piper, kokoro, pocket, supertonic déjà écoutés)
+          for paire in "qwen3:qwen-tts soundfile"; do
             moteur=${paire%%:*}
             python -m venv /tmp/$moteur
+            /tmp/$moteur/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
             /tmp/$moteur/bin/pip install -q ${paire#*:} && /tmp/$moteur/bin/python essais/essai_voix.py $moteur sortie \
               || echo "::warning::$moteur a échoué"
           done

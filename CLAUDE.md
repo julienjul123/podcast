@@ -10,7 +10,7 @@ Un épisode parle de l'actualité, jamais de la vie personnelle ou professionnel
 Les sujets, priorités et exclusions sont dans @centres-interet.md : c'est la référence unique.
 Quand l'utilisateur demande un changement de goût, modifier ce fichier.
 - Fraîcheur : 24 h (72 h le lundi). Ne pas répéter les 3 épisodes précédents.
-- Durée : celle indiquée dans centres-interet.md (10 minutes par défaut).
+- Durée : celle indiquée dans centres-interet.md (la seule valeur qui compte).
 
 ## Chaîne à 3 agents (définis dans .claude/agents/)
 La session principale est le chef d'orchestre : elle lance les agents l'un après l'autre.

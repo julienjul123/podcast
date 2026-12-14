@@ -55,6 +55,12 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Surf, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/surfing
 - Ski de fond, FasterSkier (anglais) : https://fasterskier.com/feed/
 
+- Cybersécurité, CERT-FR (officiel) : https://www.cert.ssi.gouv.fr/actualite/feed/
+- Cybersécurité et ESN, LeMagIT : https://www.lemagit.fr/rss/ContentSyndication.xml
+- IA, ActuIA : https://www.actuia.com/feed/
+- Montagne, Altitude News : https://www.altitude.news/feed/
+- Ski nordique, Nordic Mag : https://www.nordicmag.info/feed/
+
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
 20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,

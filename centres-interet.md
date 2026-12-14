@@ -8,6 +8,8 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
   freeride, surf, skate, BMX, VTT, exploits et premières (les chutes graves sans complaisance)
 - Les autres actualités sportives marquantes (toujours sans football)
 - ESN et services numériques
+- Cybersécurité et intelligence artificielle
+- Montagne et neige : enneigement, stations, vie et environnement en altitude
 
 ## Aussi
 - Tech et nouvelles technologies
@@ -27,4 +29,4 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Ton : journal radio professionnel, du punch et de la vivacité, surtout pas scolaire
 - Sources de confiance et réputées, spécialisées si possible, articles détaillés
 - Plusieurs points de vue quand un sujet fait débat
-- Durée : environ 10 minutes (valeur par défaut, à changer ici ; compter 150 à 160 mots par minute)
+- Durée : environ 15 minutes (à changer ici ; compter 150 à 160 mots par minute, soit à peu près 2300 mots)

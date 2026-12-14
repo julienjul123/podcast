@@ -61,6 +61,26 @@ def supertonic(dossier):
         tts.save_audio(son, str(dossier / f"supertonic-{nom}.wav"))
 
 
+def qwen3(dossier):
+    import soundfile as sf
+    import torch
+    from qwen_tts import Qwen3TTSModel
+
+    def charger(nom):
+        return Qwen3TTSModel.from_pretrained(f"Qwen/Qwen3-TTS-12Hz-1.7B-{nom}", device_map="cpu", dtype=torch.float32)
+
+    consigne = "Ton de journal radio français : vivant, dynamique, articulé."
+    modele = charger("CustomVoice")
+    for nom in ("Serena", "Ryan"):
+        sons, hz = modele.generate_custom_voice(text=TEXTE, language="French", speaker=nom, instruct=consigne)
+        sf.write(dossier / f"qwen3-{nom}.wav", sons[0], hz)
+    del modele
+    sons, hz = charger("VoiceDesign").generate_voice_design(
+        text=TEXTE, language="French",
+        instruct="Femme française, sans accent étranger, journaliste radio, voix chaleureuse, dynamique et articulée.")
+    sf.write(dossier / "qwen3-voix-dessinee.wav", sons[0], hz)
+
+
 if __name__ == "__main__":
     moteur, sortie = sys.argv[1], Path(sys.argv[2])
     sortie.mkdir(parents=True, exist_ok=True)
