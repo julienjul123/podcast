@@ -16,6 +16,7 @@ from pathlib import Path
 
 VOIX_EDGE = os.environ.get("VOIX_EDGE", "fr-FR-DeniseNeural")  # voix native française
 DEBIT_EDGE = os.environ.get("DEBIT_EDGE", "+5%")  # débit « journal radio »
+GRAVE_EDGE = -6  # décalage de hauteur en Hz : voix un peu plus grave
 VOIX_PIPER = os.environ.get("VOIX_PIPER", "fr_FR-siwis-medium")
 
 
@@ -52,7 +53,7 @@ def prosodie(rang: int) -> tuple[str, str]:
     """(débit, hauteur) du paragraphe : la voix relance en tête de rubrique puis varie."""
     base = int(DEBIT_EDGE.rstrip("%"))
     ecart, hauteur = (4, 6) if rang == 0 else ((-1, -2) if rang % 2 else (2, 2))
-    return f"{base + ecart:+d}%", f"{hauteur:+d}Hz"
+    return f"{base + ecart:+d}%", f"{hauteur + GRAVE_EDGE:+d}Hz"
 
 
 def avec_edge(texte: str, brut: Path) -> None:
