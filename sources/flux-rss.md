@@ -87,6 +87,15 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Auto, AutoHebdo : https://www.autohebdo.fr/feed
 - Auto, DailySportsCar : https://www.dailysportscar.com/feed
 
+- Sciences, CNRS Le Journal : https://lejournal.cnrs.fr/rss
+- Sciences, Sciences et Avenir : https://www.sciencesetavenir.fr/rss.xml
+- Sciences, Pour la Science : https://www.pourlascience.fr/rss/all.xml
+- Sciences, Inserm (santé, recherche) : https://presse.inserm.fr/feed/
+- Sciences, Nature (anglais) : https://www.nature.com/nature.rss
+- Sciences, Phys.org (anglais) : https://phys.org/rss-feed/
+- Sciences, ScienceDaily (anglais) : https://www.sciencedaily.com/rss/top/science.xml
+- Sciences, Quanta Magazine (anglais) : https://www.quantamagazine.org/feed/
+
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
 20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,

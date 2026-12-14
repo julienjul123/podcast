@@ -12,6 +12,8 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Les autres actualités sportives marquantes (toujours sans football)
 - Bricolage et hacking, logiciel et matériel : électronique, Arduino, Raspberry Pi, ESP32, impression 3D,
   logiciels libres, détournements et réparations astucieuses
+- Sciences au sens large : recherche, santé, environnement et climat, physique, biologie, archéologie,
+  astronomie
 - ESN et services numériques
 - Cybersécurité et intelligence artificielle
 - Montagne et neige : enneigement, stations, vie et environnement en altitude
@@ -20,7 +22,6 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Tech et nouvelles technologies
 - Économie
 - Actualité mondiale
-- Sciences
 - Spatial
 - Militaire / défense
 - Aviation
