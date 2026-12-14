@@ -1,0 +1,1 @@
+qwen3: 713 s pour 3 extrait(s), installation exclue
