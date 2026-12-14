@@ -101,3 +101,12 @@ def test_un_titre_n_est_jamais_lu_seul():
     blocs = decouper("Biathlon.\nLe Grand-Bornand accueillait la Coupe du monde ce week-end, devant une foule nombreuse.")
     assert len(blocs) == 1 and blocs[0].startswith("Biathlon. Le Grand-Bornand")
     assert decouper("À demain.") == ["À demain."]
+
+
+def test_une_semaine_d_episodes_gardee(tmp_path):
+    from publier_flux import elaguer, episodes
+
+    for jour in range(1, 10):
+        (tmp_path / f"2026-12-{jour:02d}.mp3").write_bytes(b"x")
+    elaguer(tmp_path)
+    assert [m.stem for m in episodes(tmp_path)] == [f"2026-12-{j:02d}" for j in range(9, 2, -1)]

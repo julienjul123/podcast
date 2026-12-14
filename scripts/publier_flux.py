@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
 
-GARDER = 14
+GARDER = 7  # une semaine
 ITUNES = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 ET.register_namespace("itunes", ITUNES)
 
@@ -30,7 +30,7 @@ def construire_flux(dossier: Path, base: str) -> bytes:
         ("title", "Le Brief du matin"),
         ("link", base),
         ("language", "fr"),
-        ("description", "Dix minutes d'actualité, sans politique ni football."),
+        ("description", "L'actualité du jour, sans politique ni football."),
     ):
         ET.SubElement(canal, balise).text = valeur
     ET.SubElement(canal, f"{{{ITUNES}}}block").text = "Yes"  # hors annuaires

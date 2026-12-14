@@ -81,7 +81,7 @@ Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml
 - Voix : Qwen3-TTS (scripts/synthese_qwen.py, réglages dans scripts/voix.json : locuteur et consigne
   de ton), réparti sur 8 machines. Secours : edge-tts, puis Piper. Normalisation ffmpeg à -16 LUFS.
 - Un chapitre MP3 par titre `##` (visibles dans AntennaPod) : garder des titres courts.
-- scripts/publier_flux.py : garde 14 épisodes et écrit feed.xml.
+- scripts/publier_flux.py : garde une semaine (7 épisodes), supprime les plus anciens à chaque génération et écrit feed.xml.
 - Tests : `python -m pytest -q`.
 Piège : un titre d'un ou deux mots envoyé seul à Qwen3 sort avec un accent anglais ; `decouper` le
 colle au paragraphe suivant. Ne jamais faire lire de bloc très court isolé.
