@@ -77,14 +77,14 @@ Comparer chaque nom, chiffre, date et résultat du script au dossier ; corriger 
 s'y trouve pas ; contrôler exclusions, durée et section Sources.
 
 ## mp3-et-flux
-Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml). Compter 20 à 30 min.
-- Voix : Qwen3-TTS (scripts/synthese_qwen.py, réglages dans scripts/voix.json : locuteur et consigne
-  de ton), réparti sur 8 machines. Secours : edge-tts, puis Piper. Normalisation ffmpeg à -16 LUFS.
+Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml). Compter 3 à 5 min.
+- Voix : une seule, edge-tts `fr-FR-DeniseNeural`, débit +5 %. Secours : Piper (français). Normalisation
+  ffmpeg à -16 LUFS.
+- Piège : ne pas reprendre Qwen3-TTS avec ses voix intégrées (aucune n'est française) : accent anglais
+  refusé par l'auditeur. Pour toute nouvelle voix, exiger une voix native française.
 - Un chapitre MP3 par titre `##` (visibles dans AntennaPod) : garder des titres courts.
 - scripts/publier_flux.py : garde une semaine (7 épisodes), supprime les plus anciens à chaque génération et écrit feed.xml.
 - Tests : `python -m pytest -q`.
-Piège : un titre d'un ou deux mots envoyé seul à Qwen3 sort avec un accent anglais ; `decouper` le
-colle au paragraphe suivant. Ne jamais faire lire de bloc très court isolé.
 Piège : sur le serveur GitHub, un dépôt apt annexe peut répondre 403 ; ne pas faire échouer
 l'installation de ffmpeg sur `apt-get update`.
 Piège : ne pas utiliser upload-artifact, le quota de stockage du compte GitHub est plein.

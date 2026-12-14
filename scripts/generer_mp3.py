@@ -1,7 +1,7 @@
 """Transforme un script d'épisode (Markdown) en MP3.
 
-Voix principale : Qwen3-TTS, calculée à part par synthese_qwen.py (DOSSIER_PARTIES).
-Secours : edge-tts (service Microsoft non officiel), puis Piper (local au serveur, modèle fr_FR-siwis-medium, CC-BY 4.0).
+Voix principale : edge-tts, voix native française (service Microsoft non officiel).
+Secours : Piper (local au serveur, modèle fr_FR-siwis-medium, CC-BY 4.0).
 Usage : python scripts/generer_mp3.py episodes/AAAA-MM-JJ.md sortie.mp3
 """
 import asyncio
@@ -14,8 +14,8 @@ import tempfile
 import wave
 from pathlib import Path
 
-VOIX_EDGE = os.environ.get("VOIX_EDGE", "fr-FR-HenriNeural")
-DEBIT_EDGE = os.environ.get("DEBIT_EDGE", "+8%")  # débit « journal radio »
+VOIX_EDGE = os.environ.get("VOIX_EDGE", "fr-FR-DeniseNeural"  # voix native française)
+DEBIT_EDGE = os.environ.get("DEBIT_EDGE", "+5%")  # débit « journal radio »
 VOIX_PIPER = os.environ.get("VOIX_PIPER", "fr_FR-siwis-medium")
 
 
