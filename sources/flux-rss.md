@@ -99,8 +99,6 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Ski alpin, Planetski : https://www.planetski.eu/feed/
 - Handball, FFHandball : https://www.ffhandball.fr/feed/
 - Handball, HandNews Europe (Handball Planet) : https://www.handball-planet.com/feed/
-- Voile, Yacht.de (allemand) : https://www.yacht.de/feed
-- VTT, Vojo concurrent Pinkbike : https://www.pinkbike.com/pinkbike_xml_feed.php
 - Glisse, Unofficial Networks : https://unofficialnetworks.com/feed/
 - Montagne, Alpine Mag : https://alpinemag.fr/feed/
 - Montagne, Explorersweb : https://explorersweb.com/feed/
@@ -116,3 +114,4 @@ RTS (flux), ski-nordique (flux), Ski-Chrono, Le Média Positif, ONU Info
 Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalnews.com, france3-regions.franceinfo.fr (Clermont-Ferrand)
 - Le Semeur Hebdo (adresse introuvable), Clermont Infos 63 (pas de flux, 404), Le Journal de l'éco (refus robots.txt)
 - Course au Large et Figaro Nautisme (403), Voiles et Voiliers (refus robots.txt), ActuNautique (ne répond pas)
+- Pinkbike (refus robots.txt)
