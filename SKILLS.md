@@ -48,6 +48,8 @@ Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml
   modèle téléchargé par le serveur GitHub, données CC-BY 4.0), normalisation ffmpeg à -16 LUFS.
 - scripts/publier_flux.py : garde 14 épisodes et écrit feed.xml.
 - Tests : `python -m pytest -q`.
+Piège : sur le serveur GitHub, un dépôt apt annexe peut répondre 403 ; ne pas faire échouer
+l'installation de ffmpeg sur `apt-get update`.
 Piège : ne pas utiliser upload-artifact, le quota de stockage du compte GitHub est plein.
 Piège : en local chez Claude, edge-tts est refusé par le réseau (403) ; et sherpa-onnx ne sait pas
 lire la voix Piper, utiliser piper-tts.
