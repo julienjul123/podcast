@@ -93,3 +93,11 @@ def test_meteo_une_ligne_lisible():
             "wind_gusts_10m_max": [50]}
     assert ligne("Giat", jour, 0) == (
         "- Giat, 2026-12-15 : neige, de -3 °C à 1.5 °C, pluie ?, neige 4.2 cm, rafales 50 km/h")
+
+
+def test_un_titre_n_est_jamais_lu_seul():
+    from synthese_qwen import decouper
+
+    blocs = decouper("Biathlon.\nLe Grand-Bornand accueillait la Coupe du monde ce week-end, devant une foule nombreuse.")
+    assert len(blocs) == 1 and blocs[0].startswith("Biathlon. Le Grand-Bornand")
+    assert decouper("À demain.") == ["À demain."]

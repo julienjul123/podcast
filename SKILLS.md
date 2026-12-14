@@ -68,6 +68,8 @@ Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml
 - Un chapitre MP3 par titre `##` (visibles dans AntennaPod) : garder des titres courts.
 - scripts/publier_flux.py : garde 14 épisodes et écrit feed.xml.
 - Tests : `python -m pytest -q`.
+Piège : un titre d'un ou deux mots envoyé seul à Qwen3 sort avec un accent anglais ; `decouper` le
+colle au paragraphe suivant. Ne jamais faire lire de bloc très court isolé.
 Piège : sur le serveur GitHub, un dépôt apt annexe peut répondre 403 ; ne pas faire échouer
 l'installation de ffmpeg sur `apt-get update`.
 Piège : ne pas utiliser upload-artifact, le quota de stockage du compte GitHub est plein.

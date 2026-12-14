@@ -23,8 +23,13 @@ def repartir(tailles: list[int], nb: int) -> list[list[int]]:
 
 def decouper(texte: str, limite: int = 400) -> list[str]:
     """Blocs d'au plus « limite » caractères, coupés entre deux phrases ou paragraphes."""
-    blocs = []
+    blocs, titre = [], ""
     for paragraphe in texte.split("\n"):
+        # Lu seul, un titre d'un ou deux mots peut sortir avec l'accent anglais : on le colle à la suite.
+        if len(paragraphe.strip()) < 40:
+            titre = f"{titre} {paragraphe.strip()}".strip()
+            continue
+        paragraphe, titre = f"{titre} {paragraphe.strip()}".strip(), ""
         courant = ""
         for phrase in re.split(r"(?<=[.!?…])\s+", paragraphe.strip()):
             if courant and len(courant) + len(phrase) + 1 > limite:
@@ -33,6 +38,8 @@ def decouper(texte: str, limite: int = 400) -> list[str]:
             courant = f"{courant} {phrase}".strip()
         if courant:
             blocs.append(courant)
+    if titre:
+        blocs.append(titre)
     return blocs
 
 

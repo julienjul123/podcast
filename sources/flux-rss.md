@@ -72,6 +72,12 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Bricolage, Raspberry Pi : https://www.raspberrypi.com/news/feed/
 - Bricolage, Jeff Geerling : https://www.jeffgeerling.com/blog.xml
 
+- Voile, Bateaux.com : https://www.bateaux.com/rss
+- Voile, Course au Large : https://www.courseaularge.com/feed
+- Voile, Voiles et Voiliers : https://voilesetvoiliers.ouest-france.fr/rss
+- Voile, ActuNautique : https://www.actunautique.com/rss
+- Voile, Figaro Nautisme : https://figaronautisme.meteoconsult.fr/rss
+
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
 20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,
