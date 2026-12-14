@@ -72,11 +72,14 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Bricolage, Raspberry Pi : https://www.raspberrypi.com/news/feed/
 - Bricolage, Jeff Geerling : https://www.jeffgeerling.com/blog.xml
 
-- Voile, Bateaux.com : https://www.bateaux.com/rss
-- Voile, Course au Large : https://www.courseaularge.com/feed
-- Voile, Voiles et Voiliers : https://voilesetvoiliers.ouest-france.fr/rss
-- Voile, ActuNautique : https://www.actunautique.com/rss
-- Voile, Figaro Nautisme : https://figaronautisme.meteoconsult.fr/rss
+
+- Voile, Tip & Shaft : https://www.tipandshaft.com/feed/
+- Voile, ScanVoile : https://www.scanvoile.com/feeds/posts/default
+- Voile, Mers et Bateaux : https://www.mersetbateaux.com/feed/
+- Voile, Yachting World : https://www.yachtingworld.com/feed
+- Voile, Sail World : https://www.sail-world.com/rss
+- Voile, Scuttlebutt : https://www.sailingscuttlebutt.com/feed/
+- Voile, Bateaux.com : https://www.bateaux.com/feed
 
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
@@ -84,3 +87,4 @@ Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC B
 RTS (flux), ski-nordique (flux), Ski-Chrono, Le Média Positif, ONU Info
 Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalnews.com, france3-regions.franceinfo.fr (Clermont-Ferrand)
 - Le Semeur Hebdo (adresse introuvable), Clermont Infos 63 (pas de flux, 404), Le Journal de l'éco (refus robots.txt)
+- Course au Large et Figaro Nautisme (403), Voiles et Voiliers (refus robots.txt), ActuNautique (ne répond pas)
