@@ -15,6 +15,12 @@ dans une recherche (PROVENANCE_REQUIRED) et personne n'est là pour répondre. N
 contourner ; d'où la collecte par GitHub.
 Piège : la recherche remonte vite les courses de la saison précédente, toujours vérifier l'année.
 
+## lancer-un-workflow
+Dans une session Claude, `gh workflow run` échoue (GraphQL indisponible). Utiliser l'API REST :
+`gh api -X POST repos/julienjul123/podcast/actions/workflows/<fichier>.yml/dispatches -f ref=main`,
+puis `gh api "repos/julienjul123/podcast/actions/workflows/<fichier>.yml/runs?per_page=1"`.
+Piège : un commit marqué `[skip ci]` ne déclenche aucun workflow.
+
 ## recouper-verifier
 Quand : étape 2, agent agregateur.
 1. Regrouper les doublons par événement.

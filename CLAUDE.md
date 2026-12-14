@@ -31,7 +31,7 @@ GitHub lit les flux chaque nuit (.github/workflows/collecte.yml) et les publie s
 Le chef d'orchestre le copie pour le collecteur :
 `git fetch origin collecte && git show origin/collecte:collecte-rss.md > work/AAAA-MM-JJ/flux.md`
 (utiliser FETCH_HEAD si origin/collecte n'existe pas). Si le relevé a plus de 12 h, lancer
-`gh workflow run collecte.yml`, attendre le run, puis le reprendre.
+`gh api -X POST repos/julienjul123/podcast/actions/workflows/collecte.yml/dispatches -f ref=main`, attendre le run, puis le reprendre.
 
 ## Publication
 1. Vérifier le script (longueur, rubriques, section `## Sources`).
