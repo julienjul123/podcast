@@ -49,3 +49,11 @@ lire la voix Piper, utiliser piper-tts.
 GitHub, Settings, Pages : Deploy from a branch, `gh-pages`, dossier racine.
 Dépôt privé : Pages exige un abonnement GitHub payant ; sinon rendre le dépôt public.
 Puis ajouter `https://julienjul123.github.io/podcast/feed.xml` dans AntennaPod.
+
+## nettoyer-un-depot-avant-publication
+Quand : un dépôt devient public et son historique contient des choses à retirer.
+1. Sauvegarder (`git bundle create ... --all`), corriger les fichiers.
+2. `git checkout --orphan propre`, un seul commit, `git branch -M main`, `git push -f`.
+3. Vérifier les autres branches, les auteurs des commits et les messages.
+Piège : GitHub garde les anciens commits accessibles par leur identifiant (et la liste des runs
+Actions les affiche). Pour une purge complète : supprimer puis recréer le dépôt, ou demander au support.
