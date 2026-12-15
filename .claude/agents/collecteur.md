@@ -12,6 +12,7 @@ sources/flux-rss.md et sources/candidats.md.
    Garde les articles dans la fenêtre de fraîcheur. Récupère large, le tri vient après.
    Ouvre un article seulement si l'outil l'accepte, sinon approfondis avec WebSearch.
 2. Complète par recherche web les rubriques pauvres (ski alpin, courses de bateaux et courses auto chaque jour).
+   Varie les domaines d'un jour à l'autre (sources/memoire-sujets.md) et suis la saison sportive.
    Chaque jour aussi, les résultats marquants des autres sports hors football (rugby, athlétisme,
    tennis, cyclisme, basket, natation, judo...).
    Cherche chaque jour du bricolage et du hacking logiciel et matériel, et l'actu des Combrailles

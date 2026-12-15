@@ -144,3 +144,20 @@ def test_ligne_neige_en_centimetres():
     assert ligne_neige("Super-Besse", 0.42, [1.0, 3.5]) == (
         "- Super-Besse : 42 cm au sol (estimation), neige fraîche 1 cm aujourd'hui et 3.5 cm demain")
     assert "hauteur inconnue" in ligne_neige("Le Lioran", None, [None, None])
+
+
+def test_saison_sportive():
+    from datetime import date
+    from variete import saison_sportive
+
+    assert saison_sportive(date(2026, 12, 15)) == "hiver" and saison_sportive(date(2027, 3, 31)) == "hiver"
+    assert saison_sportive(date(2027, 4, 1)) == "été" and saison_sportive(date(2027, 10, 31)) == "été"
+
+
+def test_chevauchement_des_sources_entre_deux_episodes():
+    from variete import chevauchement, sources
+
+    hier = "## A\nx\n\n## Sources\n- https://www.a.fr/1\n- https://b.com/2\n"
+    jour = "## A\nx\n\n## Sources\n- https://a.fr/9\n- https://c.org/3\n"
+    assert sources(hier) == {"a.fr", "b.com"}
+    assert chevauchement(sources(jour), sources(hier)) == 0.5

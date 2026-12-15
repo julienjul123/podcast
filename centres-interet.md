@@ -22,6 +22,16 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Le sport est la partie la plus fournie (environ 40 % de l'épisode) et couvre toute l'actualité
   sportive marquante : rugby, athlétisme, tennis, cyclisme, basket, natation, judo, etc. Sans football.
 
+## Saisons sportives (Claude choisit les événements et les sujets)
+- Novembre à mars : tous les sports d'hiver (ski, biathlon, saut, freeski, snowboard, patinage, hockey,
+  bobsleigh, luge, curling, ski-alpinisme...), en plus du handball et du rugby.
+- Avril à octobre : sports d'été (athlétisme, natation, cyclisme, tennis, voile, surf, escalade, triathlon...).
+- Les grands événements de l'autre saison restent possibles (Vendée Globe, F1, grandes finales).
+
+## Variété
+- Ne pas retomber chaque jour sur les mêmes sujets : thème du jour, découverte et sources variés,
+  fondés sur des articles techniques et de niche (SKILLS.md, varier-les-sujets).
+
 ## Aussi
 - Tech et nouvelles technologies
 - Économie

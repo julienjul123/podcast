@@ -27,6 +27,20 @@ Quand : à chaque lancement, agent collecteur puis agrégateur.
    relevé suivant ; noter chaque essai dans sources/candidats.md.
 4. Retirer un flux qui échoue ; un refus va dans « Écartés ».
 
+## varier-les-sujets
+Quand : agrégateur (choix) puis rédacteur, à chaque épisode. Lire sources/memoire-sujets.md.
+1. Thème du jour : choisi selon l'actualité parmi électronique et maker, espace et astronomie, archéologie,
+   santé et biologie, climat et montagne, ingénierie et transports, IA et logiciel libre. Exclure les
+   thèmes des deux derniers épisodes. Il reçoit un vrai développement et des sources de niche.
+2. Le zoom ne reprend pas la famille des 3 derniers zooms.
+3. `## Découverte` (avant « Bonnes nouvelles ») : un sujet inattendu mais proche des goûts, tiré d'un blog
+   d'expert, d'un labo, d'une revue spécialisée ou d'un projet libre. Vérifié ou écarté.
+4. Au moins 2 sources nouvelles ou peu utilisées par jour ; moins de 60 % de domaines déjà cités la veille
+   (scripts/variete.py, chevauchement).
+5. Sport : suivre la saison (scripts/variete.py, saison_sportive) ; réduire ce qui a eu une longue place
+   la veille, sauf grosse actualité.
+6. Mettre à jour sources/memoire-sujets.md (7 lignes maximum).
+
 ## revoir-les-sources
 Quand : étape 2, agent agregateur, à chaque lancement.
 1. Juger chaque nouvelle source : fiable, spécialisée, datée, détaillée, à jour, sans politique ni football.
@@ -72,14 +86,14 @@ Pas de point d'exclamation, pas d'exclamations (« Énorme. », « Magnifique. �
 ## plan-de-l-episode
 Quand : agrégateur (classement) puis rédacteur, à chaque épisode. Toujours cet ordre, par familles :
 1. Ouverture : les gros titres, dans l'ordre où ils seront traités.
-2. Sport (environ 40 % de l'épisode) : ski (biathlon, alpin, fond), handball, autres sports
-   marquants (rugby, athlétisme, tennis, cyclisme, etc.), courses auto, voile, glisse et montagne.
+2. Sport (environ 40 % de l'épisode, selon la saison : sports d'hiver de novembre à mars, d'été ensuite) :
+   ski (biathlon, alpin, fond), handball, autres sports marquants, courses auto, voile, glisse et montagne.
 3. Le zoom (pause au milieu de l'épisode).
 4. Tech : cyber et IA, numérique et ESN, bricolage et hacking.
 5. Sciences : sciences, santé, environnement, espace.
 6. Monde : actualité mondiale, économie, défense, aviation.
 7. Près de chez vous : La météo, puis En Auvergne.
-8. Bonnes nouvelles, L'agenda du jour, À demain.
+8. Découverte, bonnes nouvelles, L'agenda du jour, À demain.
 - Un titre `##` court par rubrique. Ne pas faire d'allers-retours d'une famille à l'autre.
 - À chaque changement de famille, une phrase de transition qui fait le lien (« Des pistes à l'atelier »,
   « On lève maintenant les yeux »), sobre, sans formule répétée d'un jour à l'autre.
