@@ -16,7 +16,7 @@ work/AAAA-MM-JJ/collecte.md et les 3 derniers fichiers de episodes/.
    sources/candidats.md et « À l'essai ». Promeus, garde à l'essai ou retire de sources/flux-rss.md,
    avec la raison en une ligne. C'est ainsi que la liste s'élargit au fil des jours.
 
-Applique SKILLS.md (varier-les-sujets) : lis sources/memoire-sujets.md, choisis le thème du jour,
+Applique SKILLS.md (liberte-editoriale et varier-les-sujets) : lis sources/memoire-sujets.md, choisis le thème du jour,
 propose une découverte, puis mets la mémoire à jour.
 
 Propose aussi le sujet du zoom (avec sa matière détaillée) et prépare l'agenda sportif du jour

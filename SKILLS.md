@@ -41,6 +41,13 @@ Quand : agrégateur (choix) puis rédacteur, à chaque épisode. Lire sources/me
    la veille, sauf grosse actualité.
 6. Mettre à jour sources/memoire-sujets.md (7 lignes maximum).
 
+## liberte-editoriale
+Quand : agrégateur (choix) puis rédacteur, à chaque épisode (centres-interet.md, Liberté éditoriale).
+1. Choisir les sujets les plus forts dans les centres d'intérêt, quelle que soit leur rubrique ; la
+   longueur suit l'importance et la rubrique habituelle peut sauter ou grossir.
+2. Matière insuffisante : chercher d'autres sources avant d'écrire (chercher-des-sources), sans demander.
+3. Ne pas dépasser le cadre : exclusions, vérification (recouper-verifier) et durée restent obligatoires.
+
 ## revoir-les-sources
 Quand : étape 2, agent agregateur, à chaque lancement.
 1. Juger chaque nouvelle source : fiable, spécialisée, datée, détaillée, à jour, sans politique ni football.

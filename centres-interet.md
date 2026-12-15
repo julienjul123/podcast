@@ -28,6 +28,14 @@ Fichier à modifier librement (ou demander à Claude). Les 3 agents le lisent à
 - Avril à octobre : sports d'été (athlétisme, natation, cyclisme, tennis, voile, surf, escalade, triathlon...).
 - Les grands événements de l'autre saison restent possibles (Vendée Globe, F1, grandes finales).
 
+## Liberté éditoriale
+- Claude choisit chaque jour les sujets qui comptent le plus dans mes centres d'intérêt, sans suivre
+  une liste fixe : un sujet fort peut prendre la place d'une rubrique habituelle, une rubrique
+  sans actu solide saute.
+- S'il manque de matière, le collecteur et l'agrégateur cherchent d'autres sources (techniques,
+  de niche) sans attendre mon accord, puis les font revoir par l'agrégateur.
+- Les exclusions (politique, football) et la vérification des faits restent absolues.
+
 ## Variété
 - Ne pas retomber chaque jour sur les mêmes sujets : thème du jour, découverte et sources variés,
   fondés sur des articles techniques et de niche (SKILLS.md, varier-les-sujets).
