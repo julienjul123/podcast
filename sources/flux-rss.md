@@ -65,7 +65,6 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Auvergne, 7 Jours à Clermont : https://www.7joursaclermont.fr/feed/
 
 - Bricolage et hacking, Hackaday : https://hackaday.com/blog/feed/
-- Bricolage et hacking, Korben : https://korben.info/feed
 - Bricolage, CNX Software (cartes et matériel) : https://www.cnx-software.com/feed/
 - Bricolage, MiniMachines : https://www.minimachines.net/feed
 - Bricolage, Framboise 314 (Raspberry Pi) : https://www.framboise314.fr/feed/
@@ -86,7 +85,6 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Auto, Motorsport Endurance : https://fr.motorsport.com/rss/wec/news/
 - Auto, F1i : https://f1i.com/feed
 - Auto, AutoHebdo : https://www.autohebdo.fr/feed
-- Auto, DailySportsCar : https://www.dailysportscar.com/feed
 
 - Sciences, CNRS Le Journal : https://lejournal.cnrs.fr/rss
 - Sciences, Sciences et Avenir : https://www.sciencesetavenir.fr/rss.xml
@@ -112,7 +110,7 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
 20 Minutes, Positivr, Air Journal, SpaceNews, The Conversation, Meta-Defense, ESA,
 RTS (flux), ski-nordique (flux), Ski-Chrono, Le Média Positif, ONU Info
-Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalnews.com, france3-regions.franceinfo.fr (Clermont-Ferrand)
+Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalnews.com, france3-regions.franceinfo.fr (Clermont-Ferrand). Refusé par robots.txt (15/12/2026) : dailysportscar.com (retiré des « À l'essai »), ouest-france.fr.
 - Le Semeur Hebdo (adresse introuvable), Clermont Infos 63 (pas de flux, 404), Le Journal de l'éco (refus robots.txt)
 - Course au Large et Figaro Nautisme (403), Voiles et Voiliers (refus robots.txt), ActuNautique (ne répond pas)
 - Pinkbike (refus robots.txt)

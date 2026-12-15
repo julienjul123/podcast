@@ -105,6 +105,8 @@ Quand : épisode de novembre à avril, si le relevé contient « ### Neige » (s
 - La hauteur au sol vient d'un modèle : dire « environ » ou « estimation », jamais « sur les pistes ».
 - Ouvertures de stations et pistes : à vérifier par recherche sur le site de la station ; sinon ne rien dire.
 - Le vendredi, ajouter la tendance du week-end.
+- Stations d'Auvergne : la date d'ouverture se vérifie sur les fiches sancy.com (Super-Besse, Mont-Dore, Chastreix)
+  et sur lelioran.com. Une date affichée mais non reconfirmée n'est pas « annulée » : écrire « sous réserve d'enneigement ».
 
 ## tendances
 Quand : collecte quotidienne. Lemmy donne les sujets qui montent ; un sujet
@@ -116,6 +118,8 @@ Ne pas les collecter ni contourner.
 Quand : étape 4, agent relecteur, avant publication.
 Comparer chaque nom, chiffre, date et résultat du script au dossier ; corriger ou supprimer ce qui ne
 s'y trouve pas ; contrôler exclusions, durée et section Sources.
+Piège : pour un score de club, vérifier qui reçoit avant d'écrire « à » telle ville (« contre » n'est pas « à »).
+Longueur : les agents n'ont pas de terminal, le chef d'orchestre compte les mots hors `## Sources` avant de publier.
 
 ## mp3-et-flux
 Quand : automatique à chaque push dans episodes/ (.github/workflows/podcast.yml). Compter 3 à 5 min.

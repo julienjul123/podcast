@@ -45,3 +45,57 @@ après 3 jours différents réussis et un contrôle de sérieux.
 | Flux ajoutés le 14/12 (Ski Racing, Planetski, FFHandball, Handball Planet, Unofficial Networks, Alpine Mag, Explorersweb, BleepingComputer, Zataz, Archaeology, 3Dnatives) | voir flux-rss.md « À l'essai » | Divers | 14/12/2026 : lus par GitHub (relevé 13:23 UTC), 1er jour | Très utiles : Ski Racing, FFHandball, BleepingComputer, Planetski. Alpine Mag sans chapeau. Unofficial Networks surtout nord-américain. |
 | The Hacker News (cyber, anglais) | https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html | Cyber | 14/12/2026 : titre vu dans un résultat de recherche, page non ouverte, flux non vu | Spécialisé. Chercher l'adresse de son flux. |
 | Ouverture de pages (skiracing.com, planetski.eu) | adresses d'articles du relevé | Ski, montagne | 14/12/2026 : WebFetch refusé (autorisation sans réponse) | Non retenté, sans contournement. Les flux donnent les chapeaux. |
+| ffhandball.fr (articles EDFF, France – Suède) | https://www.ffhandball.fr/actualite/equipe-de-france/edff-ehf-euro-2026-presentation-france-suede/ | Handball | 15/12/2026 : échec (autorisation sans réponse, PROVENANCE_REQUIRED, deux pages) | Non retenté. Le flux ffhandball.fr reste lu par GitHub (relevé du 15/12 OK). Contenu repris du relevé. |
+| biathlonlive.com (article IBU Cup, Obertilliach) | https://www.biathlonlive.com/ibu-cup/les-douze-francais-selectionnes-pour-la-troisieme-etape-de-libu-cup/ | Biathlon | 15/12/2026 : échec (autorisation sans réponse) | Non retenté. Le flux biathlonlive reste OK dans le relevé. |
+| rugbypass.com (pages « Top 14 », journées 13 et 14) | https://www.rugbypass.com/fr/news/direct-resultats-et-stats-de-la-13e-journee-de-top-14/ | Rugby | 15/12/2026 : ouvert, mais contenu de la saison 2025-2026 (27-28/12/2025 et 03/01/2026) | Piège : les pages de résultats sans année mènent à une saison passée. Non retenu pour l'actu 2026-2027. Recontrôler la saison avant tout usage. |
+| altabadia.org (événement Coupe du monde ski alpin 2026, Alta Badia) | https://www.altabadia.org/it/events/audi-fis-ski-world-cup-alta-badia.html | Ski alpin | 15/12/2026 : réussi (programme 2026 lisible, 19-21/12) | Très utile pour l'agenda. Incohérence interne sur la discipline du lundi 21/12. Page d'événement, pas un flux. À retester. |
+| sancy.com (fiche Super-Besse) | https://www.sancy.com/fr/fiche/domaine-skiable/station-de-super-besse-super-besse_TFO4760345/ | Montagne, Puy-de-Dôme | 15/12/2026 : réussi (ouverture 19/12/2026 au 21/03/2027, sous réserve d'enneigement) | Source officielle de la station. Pas de valeur d'enneigement affichée. À retester avant le 19/12. Tester les fiches du Lioran, du Mont-Dore et de Chastreix. |
+| yacht.de (Golden Globe, article FR, retesté) | https://www.yacht.de/fr/regate/courses/golden-globe-race-guillou-a-hobart-nyman-arrive-a-durban/ | Voile | 15/12/2026 : réussi (article daté 11/12/2026 sur la page) | Date indiquée 11/12, et non 10/12 comme noté la veille. Avance annoncée « plus de 2 500 milles », à arbitrer avec 2 000 milles (Yachting Monthly). |
+| Yachting Monthly (Golden Globe, arrivée de Nyman à Durban) | https://www.yachtingmonthly.com/boat-events/golden-globe-race/first-golden-globe-race-boat-into-hobart-dismasted-sailor-arrives-in-durban-after-860-miles-with-a-jury-rig-107290 | Voile | 15/12/2026 : réussi (article daté 11/12/2026) | Bonne deuxième source pour l'arrivée de Nyman. Utile. À retester sur 3 jours. |
+| ehfeuro.eurohandball.com (calendrier Euro féminin 2026) | https://ehfeuro.eurohandball.com/news/en/womens-ehf-euro-2026-in-katowice-schedule-teams-and-tickets/ | Handball | 15/12/2026 : réussi (créneaux 15h30, 18h et 20h30 CET ; tour principal jusqu'au 16/12) | Source primaire européenne. Pas de date précise pour France – Suède sur la page. À retester. |
+| Recherche Voyager 1 (retour des transmissions) | sans adresse unique (PopSci, Space.com, Scientific American, ABC17/CNN, LiveScience) | Espace | 15/12/2026 : résultats datés du 11 au 12/12/2026, pages non ouvertes sauf Hackaday | Sujet confirmé par plusieurs médias. Ouvrir une page NASA si possible. |
+| Recherche Serbie (usine de Barič) | sans adresse unique (Euronews, Al Jazeera, OPB, Euroweekly) | Monde | 15/12/2026 : bilans différents selon les titres (de 7 à 14 morts) | Recouper avec Euronews du 14/12. Ne pas donner un chiffre sans l'avoir daté. |
+| stephanelarue.com (Tignes, Serbie) | résultat de recherche seulement, non ouvert | Montagne, Monde | 15/12/2026 : titres seulement | Site non identifié, non retenu. Pas de flux à tester. |
+| Recherche Vail Resorts (assemblée annuelle) | sans adresse unique (SEC) | Ski, économie | 15/12/2026 : aucun résultat de vote trouvé | Non retenu. |
+| Recherches athlétisme, tennis, basket, judo, cyclisme | sans adresse unique | Sport | 15/12/2026 : aucun résultat daté du 13 ou 14/12/2026 | Résultats remontés des saisons passées : toujours vérifier l'année. Rubriques restées vides. |
+| dailysportscar.com (flux auto) | https://www.dailysportscar.com/feed | Auto, endurance | 15/12/2026 : échec (refus robots.txt, relevé) | Écarté. Retiré de flux-rss.md (« À l'essai ») et ajouté à « Écartés ». |
+| Surfer Today (skate et surf, flux feedburner) | https://feeds.feedburner.com/surfertoday/skateboarding et .../surfing | Glisse | 15/12/2026 : flux OK mais 0 article récent, comme le 14/12 | Muet deux jours de suite. À observer : retirer si toujours muet au prochain relevé (revoir-les-sources). |
+| Sailorz (flux non déclaré) | https://sailorz.com/mercato/la-billetterie-du-sailorz-film-festival-est-ouverte/ | Voile | 15/12/2026 : un article Sailorz figure dans le relevé, sans flux Sailorz déclaré dans flux-rss.md | Origine à vérifier (collecte par GitHub). Ne pas ajouter à flux-rss.md sans flux identifié. |
+| Sources « À l'essai » lues le 15/12 (deuxième jour) | FasterSkier, Nordic Mag, Ski Racing, PlanetSKI, Unofficial Networks, Alpine Mag, Explorersweb, BleepingComputer, Zataz, FFHandball, Handball Planet, Sail-World, Scuttlebutt, Scanvoile, F1 (Motorsport.com, F1i, AutoHebdo), Hackaday, CNX, MiniMachines, Raspberry Pi, Jeff Geerling, 3Dnatives, Archaeology, LeMagIT, ActuIA, Silicon, Futura, ScienceDaily, Nature, Phys.org | Divers | 15/12/2026 : flux lus, deuxième jour | Première promotion possible après trois jours réussis (lancement du 16/12 au plus tôt). Pas de promotion aujourd'hui. |
+| valgardena.it (Coupe du monde, page officielle) | https://www.valgardena.it/it/vacanze-invernali-dolomiti/events-highlights/fis-ski-world-cup/ | Ski alpin | 15/12/2026 : réussi | Source primaire pour l'agenda. Page d'événement, pas un flux. |
+| Santé publique France (bulletin PDF hebdomadaire) | https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261209.pdf | Santé | 15/12/2026 : réussi (daté 9/12) | Source primaire, très utile pour recouper. Pas un flux. |
+| Clubic | https://www.clubic.com/actualite-644398-ransomware-akira-300-serveurs-et-3-millions-d-euros-saisis-mais-le-gang-n-a-pas-dit-son-dernier-mot.html | Tech, cyber | 15/12/2026 : réussi | Article détaillé, avec les limites. Flux non vu : à chercher. Un chiffre à vérifier. |
+| CyberScoop et TechTarget (anglais) | voir dossier du 15/12 | Cyber | 15/12/2026 : réussi | Bons recoupements sur les opérations policières. Flux non vus. |
+| Sky Sports F1 (anglais) | https://www.skysports.com/f1 | Auto | 15/12/2026 : réussi (un article) | Utile sur les effectifs, mélange analyse et rumeur. Pas de flux testé. |
+| atptour.com (officiel) | https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday | Tennis | 15/12/2026 : réussi (daté 13/12) | Source primaire pour les résultats. Pas de flux testé. |
+| lespresso.it (italien) | https://lespresso.it/c/innovazione/2026/12/07/ministeriale-intermedia-esa-15-dicembre-investimento-astronauti-luna/66292 | Spatial | 15/12/2026 : réussi | Généraliste, recoupement ponctuel seulement. |
+| lacrux.com (escalade, français) | https://www.lacrux.com/fr/ | Montagne, escalade | 15/12/2026 : réussi (article du 14/11) | Spécialisé et daté. Flux non vu : à chercher et tester. |
+| freesurfmagazine.com (surf, anglais) | https://freesurfmagazine.com/pipe-masters-2026-opening-rounds-results | Glisse : surf | 15/12/2026 : réussi (dates internes divergentes, 13 ou 14/12) | Utile pour les compétitions à Hawaï. Flux non vu. |
+| Val Gardena, entraînement (guide-ski.fr) | https://guide-ski.fr/val-gardena-2026/ | Ski alpin | 15/12/2026 : réussi (2e jour), quelques incohérences internes | Utile mais jeune : à retester, pas de flux. |
+| ouest-france.fr | pages voile et handball vues en recherche | Divers | 15/12/2026 : refus robots.txt | Écarté, ajouté à « Écartés ». |
+| cnews.fr, ici.fr, rcf.fr, cisa.gov | pages vues en recherche | Divers | 15/12/2026 : erreur du site | Non retenté. Pas classé comme refus. |
+
+## Décisions de revue du 15/12/2026 (flux « À l'essai » de flux-rss.md)
+Aucune promotion : les flux n'ont que deux jours de relevé (14 et 15/12), il en faut trois.
+
+| Flux | Décision | Raison |
+|---|---|---|
+| Lemmy selfhosted | À l'essai | Sert de tendance, rien à diffuser sans source éditoriale. |
+| Surfer Today skate et surf | À l'essai | Aucun article récent deux jours de suite ; retirer si toujours muet le 28/12 (deux semaines). |
+| FasterSkier, Nordic Mag | À l'essai | Utiles et datés ; Nordic Mag très fourni. Promotion possible le 16/12. |
+| CERT-FR, LeMagIT, ActuIA, BleepingComputer, Zataz | À l'essai | Fiables et utiles sur le sujet du jour. Promotion possible le 16/12. |
+| Altitude News | À l'essai | Peu d'articles (un aujourd'hui). |
+| 7 Jours à Clermont | À l'essai | Seule source locale ; aucune actu des Combrailles. |
+| Hackaday, CNX, MiniMachines, Raspberry Pi, Jeff Geerling | À l'essai | Utiles ; CNX contient des articles sponsorisés à écarter. |
+| Korben (ligne dans « À l'essai ») | Retiré | Doublon du flux déjà présent en Tech, lu deux fois. |
+| Framboise 314, Arduino Blog | À l'essai | Aucun article récent ; revoir à deux semaines. |
+| Tip & Shaft, ScanVoile, Sail World, Scuttlebutt | À l'essai | ScanVoile et Scuttlebutt utiles. |
+| Yachting World | À l'essai | Aucun article récent ; revoir à deux semaines. |
+| Nextgen-Auto, Motorsport F1 et Endurance, F1i, AutoHebdo | À l'essai | Utiles et datés. Promotion possible le 16/12. |
+| Motorsport WRC | À l'essai | Aucun article (intersaison probable). |
+| CNRS, Sciences et Avenir, Nature, Phys.org, ScienceDaily, Quanta | À l'essai | Utiles ; vérifier la date de l'étude, pas celle de l'article. |
+| Inserm | À l'essai | Aucun article récent ; revoir à deux semaines. |
+| Ski Racing, Planetski, Unofficial Networks | À l'essai | Utiles ; Unofficial surtout nord-américain. |
+| FFHandball, Handball Planet | À l'essai | Utiles ; FFHandball a un horaire discordant sur France - Croatie, à recouper. |
+| Alpine Mag, Explorersweb | À l'essai | Alpine Mag sans chapeau et vidéos ou faits anciens ; juger à nouveau le 16/12. |
+| Archaeology, 3Dnatives | À l'essai | Fiables, peu d'actu forte. |
