@@ -99,3 +99,54 @@ Aucune promotion : les flux n'ont que deux jours de relevé (14 et 15/12), il en
 | FFHandball, Handball Planet | À l'essai | Utiles ; FFHandball a un horaire discordant sur France - Croatie, à recouper. |
 | Alpine Mag, Explorersweb | À l'essai | Alpine Mag sans chapeau et vidéos ou faits anciens ; juger à nouveau le 16/12. |
 | Archaeology, 3Dnatives | À l'essai | Fiables, peu d'actu forte. |
+
+## Essais du 16/12/2026 (collecteur)
+| Source | Adresse | Rubrique | Essais (dates) | Avis |
+|---|---|---|---|---|
+| tickets.eurohandball.com (calendrier Euro féminin 2026) | https://tickets.eurohandball.com/women2026/schedule | Handball | 16/12/2026 : réussi partiel (grille illisible, pas de date pour France – Croatie) | Créneaux 15 h 30, 18 h, 20 h 30 CET au tour principal II. Date et chaîne à recouper. Ne pas se fier seule. |
+| esa.int (réunion ministérielle intermédiaire 2026) | https://www.esa.int/fr/events/esa-intermediate-ministerial-meeting-2026 | Espace | 16/12/2026 : OUVERTE PAR ERREUR (domaine esa.int dans « Écartés ») | Incident : la page a été ouverte avant vérification de la liste. Aucune autre page ESA ouverte, aucune nouvelle tentative. Décision à arbitrer par l'agrégateur et l'utilisateur. Contenu : réunion confirmée à Rome le 15/12/2026, aucun résultat sur la page. |
+| saslong.org (news Val Gardena) | https://www.saslong.org/en/news/detail/second-downhill-training-session-brought-forward/ | Ski alpin | 16/12/2026 : réussi, mais l'article date du 16/12/2025 | Piège de l'année : ne pas l'utiliser pour l'agenda 2026. Bon site officiel de la piste, à retester sur le programme 2026. |
+| sciencealert.com (article « super ice ») | https://www.sciencealert.com/a-new-super-ice-is-10-times-stronger-bringing-it-close-to-the-strength-of-concrete | Sciences, découverte | 16/12/2026 : réussi (publié le 11/10/2026, revue citée) | Reprend une étude (Colloids and Surfaces B). Date lisible. Retenu pour la découverte du jour. Trouver la revue primaire. |
+| Sources repérées en recherche, non ouvertes | ynetnews.com, newatlas.com, scitechdaily.com, thedebrief.org, dicodusport.fr (Écartés), figaronautisme.meteoconsult.fr (Écartés), stephanelarue.com (inconnu) | Divers | 16/12/2026 : pages vues dans des résultats, non ouvertes | dicodusport et figaronautisme : domaines écartés, ne pas ouvrir. stephanelarue : non identifié, non retenu. |
+| Flux du relevé 16/12 à 0 article | snowsurf.com, framboise314.fr, presse.inserm.fr, feeds Surfer Today (skate et surf) | Divers | 16/12/2026 : OK technique, 0 article récent | Surfer Today muet depuis le 14/12 (3 jours). Retirer si toujours muet le 28/12 (règle revoir-les-sources). Snowsurf et Framboise 314 : à surveiller. |
+
+## Promotion éligible (relevé du 16/12/2026, trois jours réussis : 14, 15, 16)
+Décision à l'agrégateur (revoir-les-sources). Liste indicative, non promue par le collecteur :
+- FasterSkier, Nordic Magazine (ski nordique, utiles et datés)
+- CERT-FR, LeMagIT, ActuIA, BleepingComputer, Zataz (cyber et IA)
+- Nextgen-Auto, Motorsport F1 et Endurance, F1i, AutoHebdo (auto, datés)
+- Scanvoile, Sail World, Scuttlebutt (voile : Sail World et Scanvoile ont fourni des articles datés du 14 au 16/12)
+- Hackaday, CNX Software, MiniMachines, Raspberry Pi, Jeff Geerling (bricolage : CNX contient des articles sponsorisés à écarter)
+- 3Dnatives, Archaeology, Silicon, Futura, ScienceDaily, Nature, Phys.org (sciences et tech)
+Non éligibles pour l'instant : Snowsurf, Framboise 314, Inserm (0 article), Surfer Today (muet), Altitude News (peu d'articles), Yachting World (récent mais un seul article).
+
+## Décisions de revue du 16/12/2026 (agrégateur)
+| Source | Décision | Raison |
+|---|---|---|
+| FasterSkier, Nordic Mag, Ski Racing, FFHandball, Handball Planet | Promus (Sport) | Trois jours lus, spécialisés, datés, utiles. |
+| Explorersweb | Promu (Sport, montagne) | Trois jours lus, articles datés et détaillés. |
+| Scanvoile, Sail World, Scuttlebutt | Promus (Sport, voile) | Trois jours lus, datés ; Scuttlebutt à filtrer (brèves). |
+| Nextgen-Auto, Motorsport F1 et Endurance, F1i, AutoHebdo | Promus (Sport, auto) | Trois jours lus, datés ; séparer faits et rumeurs. |
+| CERT-FR, BleepingComputer, Zataz | Promus (Cybersécurité) | Trois jours lus, fiables. |
+| ActuIA, LeMagIT | Promus (Tech, ESN) | Trois jours lus, spécialisés. |
+| Hackaday, CNX, MiniMachines, Jeff Geerling | Promus (Bricolage) | Trois jours lus, techniques ; CNX sans ses articles sponsorisés. |
+| CNRS, Sciences et Avenir, Nature, Phys.org, ScienceDaily, Archaeology | Promus (Sciences) | Trois jours lus, fiables ; vérifier la date de l'étude. |
+| 7 Jours à Clermont | Promu (Région) | Trois jours lus, seule source locale utile. |
+| Lemmy selfhosted | À l'essai | Tendance seulement, pas une source éditoriale. |
+| Surfer Today skate et surf | À l'essai | Toujours muets ; retrait le 28/12 si rien. |
+| Framboise 314, Inserm | À l'essai | Aucun article récent ; retrait le 28/12 si rien. |
+| Arduino, Raspberry Pi, Tip & Shaft, Motorsport WRC, Quanta, Yachting World, 3Dnatives, Altitude News | À l'essai | Fonctionnent mais trop peu d'articles utiles pour juger. |
+| Alpine Mag | À l'essai | Utile aujourd'hui (Tour du Mont-Blanc) mais chapeaux pauvres et beaucoup de magazine. |
+| Planetski, Unofficial Networks | À l'essai | Beaucoup de contenu commercial ou nord-américain. |
+| European Spaceflight | Nouveau candidat (16/12 : réussi) | Spécialisé, daté, analytique ; flux à trouver. |
+| Outside.fr, bateaux.com | Nouveaux candidats (16/12 : réussis) | Bons recoupements montagne et voile ; flux non vus. |
+| Electrek, XenoSpectrum, lavx.hu, EarthSky, CASRAI | Recoupements ponctuels (16/12 : réussis) | Utiles un jour donné ; Electrek éditorialise, lavx.hu est une reprise. |
+| guide-ski.fr | À l'essai, sans flux | Troisième jour réussi (résultats de l'entraînement du 15) ; page à consulter en recherche. |
+| saslong.org | Candidat agenda | Programme 2026 officiel lisible ; ses actualités remontent des années passées. |
+| Pages non obtenues le 16/12 | Non retentées | Autorisation sans réponse : handnews.fr (France – Suède, faits repris du relevé), hackaday.com (article RNG), phys.org (ESA), lemondeinformatique.fr (sanctions UE). Erreur du site : phys.org (Guatemala, Wisdom), lapresse.ca, ici.fr. Aucun contournement. |
+
+## Bilan d'incidents (16/12/2026)
+- Un domaine écarté a été ouvert par erreur : esa.int (WebFetch, une page). Pas de contournement, pas de retry. À arbitrer.
+- Aucune adresse de flux ouverte par le collecteur.
+- Une recherche Combrailles et Puy-de-Dôme : aucun article daté du 13 au 16/12 trouvé. Manque persistant.
+- Une recherche ski alpin : aucun article 2026 sur la semaine du 14 au 16/12 hors Coupe du monde (Val-d'Isère, Beaver Creek, Val Gardena, Alta Badia). Les flux Ski Racing et Planetski du relevé n'ont pas été relus jusqu'au bout.

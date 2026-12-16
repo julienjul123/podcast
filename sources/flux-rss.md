@@ -1,16 +1,30 @@
 # Flux RSS du podcast quotidien
-Vérifié le 14/12/2026. Règles : pas de politique, pas de football, sources reconnues, articles détaillés.
+Vérifié le 16/12/2026. Règles : pas de politique, pas de football, sources reconnues, articles détaillés.
 Quand un sujet fait débat, donner plusieurs points de vue.
 Priorité sport : ski (alpin, biathlon, fond) et handball.
 
 ## Sport
 - Handball, Handnews (spécialiste) : https://www.handnews.fr/feed/
+- Handball, FFHandball : https://www.ffhandball.fr/feed/
+- Handball, HandNews Europe (Handball Planet) : https://www.handball-planet.com/feed/
 - Biathlon, Biathlon Live (spécialiste) : https://biathlonlive.com/feed/
+- Ski nordique, Nordic Mag : https://www.nordicmag.info/feed/
+- Ski de fond, FasterSkier (anglais) : https://fasterskier.com/feed/
+- Ski alpin, Ski Racing : https://skiracing.com/feed/
 - Glisse, Vojo (VTT) : https://www.vojomag.com/feed/
 - Glisse, Surf Session : https://www.surfsession.com/feed/
 - Glisse, Snowsurf (snowboard) : https://www.snowsurf.com/feed/
 - Glisse, Downdays (freeski, anglais) : https://www.downdays.eu/feed/
-- Ski alpin : pas de flux lisible trouvé, recherche web chaque jour (RTS Sport, FIS)
+- Montagne, Explorersweb : https://explorersweb.com/feed/
+- Voile, ScanVoile : https://www.scanvoile.com/feeds/posts/default
+- Voile, Sail World : https://www.sail-world.com/rss
+- Voile, Scuttlebutt : https://www.sailingscuttlebutt.com/feed/
+- Auto, Nextgen-Auto F1 : https://motorsport.nextgen-auto.com/spip.php?page=backend
+- Auto, Motorsport F1 : https://fr.motorsport.com/rss/f1/news/
+- Auto, Motorsport Endurance : https://fr.motorsport.com/rss/wec/news/
+- Auto, F1i : https://f1i.com/feed
+- Auto, AutoHebdo : https://www.autohebdo.fr/feed
+- Ski alpin : compléter par recherche web chaque jour (guide-ski.fr, sites des organisateurs, FIS)
 
 ## Monde
 - Euronews : https://fr.euronews.com/rss
@@ -22,16 +36,35 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 ## Tech
 - Next : https://next.ink/feed/
 - Korben : https://korben.info/feed
+- IA, ActuIA : https://www.actuia.com/feed/
+
+## Cybersécurité
+- CERT-FR (officiel) : https://www.cert.ssi.gouv.fr/actualite/feed/
+- BleepingComputer : https://www.bleepingcomputer.com/feed/
+- Zataz : https://www.zataz.com/feed/
 
 ## ESN et services numériques
 - Le Monde Informatique : https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml
 - ChannelNews (spécialiste du secteur) : https://www.channelnews.fr/feed
 - Silicon : https://www.silicon.fr/feed
+- LeMagIT (cyber et ESN) : https://www.lemagit.fr/rss/ContentSyndication.xml
 - Compléments par recherche web : Numeum, InformatiqueNews, IT Social
+
+## Bricolage et hacking
+- Hackaday : https://hackaday.com/blog/feed/
+- CNX Software (cartes et matériel, écarter les articles sponsorisés) : https://www.cnx-software.com/feed/
+- MiniMachines : https://www.minimachines.net/feed
+- Jeff Geerling : https://www.jeffgeerling.com/blog.xml
 
 ## Nouvelles technologies et sciences
 - Futura : https://www.futura-sciences.com/rss/actualites.xml
 - Trust My Science : https://trustmyscience.com/feed/  (recouper les annonces surprenantes)
+- CNRS Le Journal : https://lejournal.cnrs.fr/rss
+- Sciences et Avenir : https://www.sciencesetavenir.fr/rss.xml
+- Nature (anglais) : https://www.nature.com/nature.rss
+- Phys.org (anglais) : https://phys.org/rss-feed/
+- ScienceDaily (anglais, vérifier la date de l'étude) : https://www.sciencedaily.com/rss/top/science.xml
+- Archéologie, Archaeology Magazine : https://archaeology.org/feed/
 
 ## Militaire
 - Zone Militaire (Opex360) : https://www.opex360.com/feed/
@@ -43,7 +76,10 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Universe Today (anglais, astronomie) : https://www.universetoday.com/feed/
 - NASA (anglais) : https://www.nasa.gov/news-release/feed/
 - Phys.org Space (anglais, copie parfois en retard) : https://phys.org/rss-feed/space-news/
-- ESA et industrie spatiale : via Euronews et recherche web
+- Industrie spatiale européenne : via Euronews et recherche web (European Spaceflight), jamais esa.int
+
+## Région
+- Auvergne, 7 Jours à Clermont : https://www.7joursaclermont.fr/feed/
 
 ## Actu heureuse
 - Reasons to be Cheerful (anglais) : https://reasonstobecheerful.world/feed/
@@ -54,57 +90,19 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Tendances auto-hébergement, Lemmy (communauté, anglais) : https://lemmy.world/feeds/c/selfhosted.xml?sort=Hot
 - Skate, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/skateboarding
 - Surf, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/surfing
-- Ski de fond, FasterSkier (anglais) : https://fasterskier.com/feed/
-
-- Cybersécurité, CERT-FR (officiel) : https://www.cert.ssi.gouv.fr/actualite/feed/
-- Cybersécurité et ESN, LeMagIT : https://www.lemagit.fr/rss/ContentSyndication.xml
-- IA, ActuIA : https://www.actuia.com/feed/
 - Montagne, Altitude News : https://www.altitude.news/feed/
-- Ski nordique, Nordic Mag : https://www.nordicmag.info/feed/
-
-- Auvergne, 7 Jours à Clermont : https://www.7joursaclermont.fr/feed/
-
-- Bricolage et hacking, Hackaday : https://hackaday.com/blog/feed/
-- Bricolage, CNX Software (cartes et matériel) : https://www.cnx-software.com/feed/
-- Bricolage, MiniMachines : https://www.minimachines.net/feed
+- Montagne, Alpine Mag : https://alpinemag.fr/feed/
+- Glisse, Unofficial Networks : https://unofficialnetworks.com/feed/
+- Ski alpin, Planetski : https://www.planetski.eu/feed/
 - Bricolage, Framboise 314 (Raspberry Pi) : https://www.framboise314.fr/feed/
 - Bricolage, Arduino Blog : https://blog.arduino.cc/feed/
 - Bricolage, Raspberry Pi : https://www.raspberrypi.com/news/feed/
-- Bricolage, Jeff Geerling : https://www.jeffgeerling.com/blog.xml
-
-
-- Voile, Tip & Shaft : https://www.tipandshaft.com/feed/
-- Voile, ScanVoile : https://www.scanvoile.com/feeds/posts/default
-- Voile, Yachting World : https://www.yachtingworld.com/feed
-- Voile, Sail World : https://www.sail-world.com/rss
-- Voile, Scuttlebutt : https://www.sailingscuttlebutt.com/feed/
-
-- Auto, Nextgen-Auto F1 : https://motorsport.nextgen-auto.com/spip.php?page=backend
-- Auto, Motorsport F1 : https://fr.motorsport.com/rss/f1/news/
-- Auto, Motorsport WRC : https://fr.motorsport.com/rss/wrc/news/
-- Auto, Motorsport Endurance : https://fr.motorsport.com/rss/wec/news/
-- Auto, F1i : https://f1i.com/feed
-- Auto, AutoHebdo : https://www.autohebdo.fr/feed
-
-- Sciences, CNRS Le Journal : https://lejournal.cnrs.fr/rss
-- Sciences, Sciences et Avenir : https://www.sciencesetavenir.fr/rss.xml
-- Sciences, Inserm (santé, recherche) : https://presse.inserm.fr/feed/
-- Sciences, Nature (anglais) : https://www.nature.com/nature.rss
-- Sciences, Phys.org (anglais) : https://phys.org/rss-feed/
-- Sciences, ScienceDaily (anglais) : https://www.sciencedaily.com/rss/top/science.xml
-- Sciences, Quanta Magazine (anglais) : https://www.quantamagazine.org/feed/
-
-- Ski alpin, Ski Racing : https://skiracing.com/feed/
-- Ski alpin, Planetski : https://www.planetski.eu/feed/
-- Handball, FFHandball : https://www.ffhandball.fr/feed/
-- Handball, HandNews Europe (Handball Planet) : https://www.handball-planet.com/feed/
-- Glisse, Unofficial Networks : https://unofficialnetworks.com/feed/
-- Montagne, Alpine Mag : https://alpinemag.fr/feed/
-- Montagne, Explorersweb : https://explorersweb.com/feed/
-- Cyber, BleepingComputer : https://www.bleepingcomputer.com/feed/
-- Cyber, Zataz : https://www.zataz.com/feed/
-- Archéologie, Archaeology Magazine : https://archaeology.org/feed/
 - Impression 3D, 3Dnatives : https://www.3dnatives.com/feed/
+- Voile, Tip & Shaft : https://www.tipandshaft.com/feed/
+- Voile, Yachting World : https://www.yachtingworld.com/feed
+- Auto, Motorsport WRC : https://fr.motorsport.com/rss/wrc/news/
+- Sciences, Inserm (santé, recherche) : https://presse.inserm.fr/feed/
+- Sciences, Quanta Magazine (anglais) : https://www.quantamagazine.org/feed/
 
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
