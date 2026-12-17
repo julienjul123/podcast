@@ -5,3 +5,4 @@ Format : date | thème du jour | zoom (famille) | découverte | sources nouvelle
 2026-12-14 | cyber (faille IIS) | cyber | aucune | lemmy selfhosted
 2026-12-15 | cyber (Akira) | cyber | aucune | cyberscoop, techtarget, clubic, explorersweb, atptour.com
 2026-12-16 | ingénierie et transports (conduite assistée Tesla) | espace (vaisseau habité européen, ESA) | 500 articles aux données tirées d'un générateur aléatoire (Blacklight) | europeanspaceflight, casrai, electrek, outside.fr, bateaux.com, xenospectrum, earthsky
+2026-12-17 | climat et montagne (effondrement glaciaire au Népal) | économie et monde (accord de libre-échange UE-Inde) | structures de l'âge du bronze sous la mer à Tel Nami (revue Antiquity) | icimod.org, heritagedaily, gmfus.org, newsdrum, outlookindia, topskinews, laola1, generation-nt, frenchbreaches, deplacementspros, americascup.com, greenprophet

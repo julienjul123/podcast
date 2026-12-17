@@ -150,3 +150,34 @@ Non éligibles pour l'instant : Snowsurf, Framboise 314, Inserm (0 article), Sur
 - Aucune adresse de flux ouverte par le collecteur.
 - Une recherche Combrailles et Puy-de-Dôme : aucun article daté du 13 au 16/12 trouvé. Manque persistant.
 - Une recherche ski alpin : aucun article 2026 sur la semaine du 14 au 16/12 hors Coupe du monde (Val-d'Isère, Beaver Creek, Val Gardena, Alta Badia). Les flux Ski Racing et Planetski du relevé n'ont pas été relus jusqu'au bout.
+
+## Décisions de revue du 17/12/2026 (agrégateur)
+| Source | Décision | Raison |
+|---|---|---|
+| Altitude News | Promu (Sport, montagne) | Quatre jours lus, articles datés et utiles (Samnaun le 14, Mera Peak le 16). |
+| Lemmy selfhosted | À l'essai | Tendance seulement, pas une source éditoriale. |
+| Surfer Today skate et surf, Framboise 314, Inserm | À l'essai | Toujours 0 article récent ; retrait le 28/12 si rien. |
+| 3Dnatives | À l'essai | Publie, mais erreur de fait repérée aujourd'hui (NeVA annoncé en terre crue, il est en pierre concassée et ciment) : recouper avant usage. |
+| Alpine Mag, Planetski, Unofficial Networks | À l'essai | Lus, mais chapeaux pauvres ou contenu commercial ; rien de retenu aujourd'hui. |
+| Arduino, Raspberry Pi, Tip & Shaft, Motorsport WRC, Quanta, Yachting World | À l'essai | Fonctionnent, trop peu d'articles utiles pour juger (1 à 4 par relevé). |
+| Skipass, rubrique freeride (candidat) | Retiré des candidats | Trois essais sans résultat (erreur, puis refus d'autorisation), pas de flux. Ne plus retenter. |
+| guide-ski.fr | À l'essai, sans flux | Erreur serveur au collecteur ; utile en recherche pour le programme. |
+| ski-biathlon.fr | Nouveau candidat (17/12 : réussi) | Programme daté avec horaires et chaîne TV, utile pour l'agenda ; flux non vu. |
+| TopSkiNews | Nouveau candidat (17/12 : réussi) | Spécialisé ski alpin, français, daté et détaillé (bilan des blessés) ; flux à trouver. |
+| ICIMOD (icimod.org) | Nouveau candidat (17/12 : réussi) | Source primaire scientifique sur les risques en haute montagne ; flux non vu. |
+| HeritageDaily | Nouveau candidat (17/12 : réussi) | Archéologie, cite la revue primaire ; flux non vu. |
+| Icones Surf (icones-surf.fr) | Nouveau candidat (17/12 : réussi) | Surf en français, daté ; piste de remplacement de Surfer Today ; flux non vu. |
+| FrenchBreaches, Génération NT | Recoupements ponctuels (17/12 : réussis) | Utiles sur Floa et Linxo ; FrenchBreaches se contredit sur un chiffre. |
+| Alsasports, Déplacements Pros, GMF, Outlook India, NewsDrum, LAOLA1, americascup.com, Green Prophet, 3DPrinting.com | Recoupements ponctuels (17/12 : réussis) | Utiles pour un sujet du jour, pas de flux testé. |
+| worldsurfleague.com | Reste « Écartés » | Incident : une page demandée par erreur le 17/12, refusée par robots.txt, rien récupéré, pas de nouvelle tentative. |
+| Pages non obtenues le 17/12 | Non retentées | Autorisation sans réponse : ffhandball.fr, handnews.fr, fr.euronews.com (UE-Inde), jeffgeerling.com, sancy.com, fr.motorsport.com, nextgen-auto.com, sciencesetavenir.fr, lemondeinformatique.fr. Erreur du site : cnews.fr, washingtontimes.com, aninews.in, blog.adafruit.com. Aucun contournement. |
+
+## Essais du 17/12/2026 (collecteur)
+| Source | Adresse | Rubrique | Essais (dates) | Avis |
+|---|---|---|---|---|
+| guide-ski.fr (dates d'ouverture des stations 2026-2027) | https://guide-ski.fr/dates-ouverture-stations-ski-2026-2027/ | Montagne, ski | 17/12/2026 : erreur serveur côté site (SERVER_ERROR), rien récupéré | Erreur technique, pas un refus : à retenter au prochain lancement. Aucune date Le Lioran confirmée ce jour, donc rien dit sur Le Lioran. |
+| skiracing.com (départ de la descente messieurs de Val Gardena) | https://skiracing.com/val-gardena-mens-downhill-start-list-2026/ | Ski alpin | 17/12/2026 : refus d'autorisation (PROVENANCE_REQUIRED, réponse non donnée à temps) | Non retenté, sans contournement. Le chapeau du relevé sert seul. |
+| skipass.com (rubrique freeride, 3e tentative) | https://www.skipass.com/news/_ski-freeride/3/ | Glisse : freeride, freestyle | 17/12/2026 : refus d'autorisation (PROVENANCE_REQUIRED) ; échecs déjà notés les 14/12 (erreur client) | Non retenté. Trois échecs sur trois jours : candidat à retirer à la prochaine revue si rien ne change. |
+| European Spaceflight (flux RSS) | aucune adresse de flux de l'éditeur | Spatial | 17/12/2026 : recherche « flux RSS » : seuls esa.int (domaine « Écartés », non ouvert) et des agrégateurs tiers | Pas de flux testé. Ne pas utiliser esa.int. À chercher autrement. |
+| atptour.com (finale Next Gen ATP Finals, 13/12) | https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday | Tennis | 17/12/2026 : résultat de recherche (non ouvert). Recoupé par une dépêche dhnet.be du 12/12 et deux autres comptes rendus de recherche | Source officielle pour le résultat. Pas de flux. À garder pour les résultats marquants hors football. |
+| Recherches judo, Top 14, Combrailles, lycée (sans adresse unique) | sans adresse unique | Sport, local | 17/12/2026 : aucun résultat daté du 16 ou 17/12 pour le judo et le Top 14 (pages 2026-2027 de journées 10 et 11 remontées, non ouvertes) ; Combrailles : aucun article daté | Rubriques restées vides. Les résultats remontent souvent d'autres saisons : toujours vérifier l'année. dicodusport.fr et sports.orange.fr (domaines « Écartés ») apparaissent dans les résultats : non ouverts, non utilisés. |

@@ -1,5 +1,5 @@
 # Flux RSS du podcast quotidien
-Vérifié le 16/12/2026. Règles : pas de politique, pas de football, sources reconnues, articles détaillés.
+Vérifié le 17/12/2026. Règles : pas de politique, pas de football, sources reconnues, articles détaillés.
 Quand un sujet fait débat, donner plusieurs points de vue.
 Priorité sport : ski (alpin, biathlon, fond) et handball.
 
@@ -16,6 +16,7 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Glisse, Snowsurf (snowboard) : https://www.snowsurf.com/feed/
 - Glisse, Downdays (freeski, anglais) : https://www.downdays.eu/feed/
 - Montagne, Explorersweb : https://explorersweb.com/feed/
+- Montagne, Altitude News : https://www.altitude.news/feed/
 - Voile, ScanVoile : https://www.scanvoile.com/feeds/posts/default
 - Voile, Sail World : https://www.sail-world.com/rss
 - Voile, Scuttlebutt : https://www.sailingscuttlebutt.com/feed/
@@ -90,7 +91,6 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Tendances auto-hébergement, Lemmy (communauté, anglais) : https://lemmy.world/feeds/c/selfhosted.xml?sort=Hot
 - Skate, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/skateboarding
 - Surf, Surfer Today (anglais) : https://feeds.feedburner.com/surfertoday/surfing
-- Montagne, Altitude News : https://www.altitude.news/feed/
 - Montagne, Alpine Mag : https://alpinemag.fr/feed/
 - Glisse, Unofficial Networks : https://unofficialnetworks.com/feed/
 - Ski alpin, Planetski : https://www.planetski.eu/feed/
