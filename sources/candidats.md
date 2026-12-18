@@ -181,3 +181,51 @@ Non éligibles pour l'instant : Snowsurf, Framboise 314, Inserm (0 article), Sur
 | European Spaceflight (flux RSS) | aucune adresse de flux de l'éditeur | Spatial | 17/12/2026 : recherche « flux RSS » : seuls esa.int (domaine « Écartés », non ouvert) et des agrégateurs tiers | Pas de flux testé. Ne pas utiliser esa.int. À chercher autrement. |
 | atptour.com (finale Next Gen ATP Finals, 13/12) | https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday | Tennis | 17/12/2026 : résultat de recherche (non ouvert). Recoupé par une dépêche dhnet.be du 12/12 et deux autres comptes rendus de recherche | Source officielle pour le résultat. Pas de flux. À garder pour les résultats marquants hors football. |
 | Recherches judo, Top 14, Combrailles, lycée (sans adresse unique) | sans adresse unique | Sport, local | 17/12/2026 : aucun résultat daté du 16 ou 17/12 pour le judo et le Top 14 (pages 2026-2027 de journées 10 et 11 remontées, non ouvertes) ; Combrailles : aucun article daté | Rubriques restées vides. Les résultats remontent souvent d'autres saisons : toujours vérifier l'année. dicodusport.fr et sports.orange.fr (domaines « Écartés ») apparaissent dans les résultats : non ouverts, non utilisés. |
+
+## Essais du 18/12/2026 (collecteur)
+| Source | Adresse | Rubrique | Essais (dates) | Avis |
+|---|---|---|---|---|
+| reussir.fr (presse régionale, article sur la station du Lioran) | https://www.reussir.fr/articles/le-lioran-en-attendant-noel-et-la-neige | Montagne, station | 18/12/2026 : réussi (article du 13/12 lisible ; ouverture du domaine annoncée le 19/12, sans garantie) | Utile pour la date d'ouverture du Lioran, à reconfirmer. Pas un flux. À retester sur 3 jours. |
+| rugbypass.com (Top 14 2026-2027, journée 11) | https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-11-resultats-stats/ | Rugby | 18/12/2026 : réussi (saison 2026-2027 confirmée, matchs des 5 et 6/12) | Résultats lisibles mais incohérences (sidebar « à venir » d'une autre journée, Pro D2 et coupes mêlées). À retester avec la journée 12. |
+| rugbypass.com (14e journée, Top 14) | https://www.rugbypass.com/fr/news/direct-resultats-et-stats-de-la-14e-journee-de-top-14/ | Rugby | 18/12/2026 : ouvert, mais saison 2025-2026 (publié le 03/01/2026) | Piège confirmé : écarté pour l'actu 2026-2027. |
+| guide-ski.fr (article Le Lioran 2026-2027, et page « Super-Besse 2026-2027 ») | https://guide-ski.fr/?p=7373 ; https://guide-ski.fr/?p=9192 | Montagne, ski | 18/12/2026 : erreur serveur (SERVER_ERROR) sur les deux pages | Troisième jour d'erreurs (17 et 18/12). À retirer des candidats au prochain relevé si l'erreur persiste. |
+| guide-ski.fr (page dates d'ouverture 2026-2027) | https://guide-ski.fr/dates-ouverture-stations-ski-2026-2027/ | Montagne, ski | 18/12/2026 : refus d'autorisation (PROVENANCE_REQUIRED), adresse non vue en recherche | Non retentée. Ne pas contourner. |
+| tennistourtalk.com, atptour.com, dhnet.be (Next Gen ATP Finals) | titres vus en recherche, non ouverts (sauf atptour vu le 15/12) | Tennis | 18/12/2026 : titres concordants sur la finale du 13/12 | Recoupement utile pour le tennis. Pas de flux. |
+| ascopost.com, cancernetwork.com, abc7.com (FDA, test multi-cancers Galleri) | titres vus en recherche, non ouverts | Santé | 18/12/2026 : titres datés du 15/12 concordants | Recoupement pour le zoom santé. Pages à ouvrir si possible. |
+| connaissancedesenergies.org (dépêche AFP sur le record de plasma WEST) | https://www.connaissancedesenergies.org/afp/fusion-nucleaire-un-nouveau-record-de-duree-de-plasma-etabli-en-france-261214 | Sciences, énergie | 18/12/2026 : titre vu en recherche, non ouvert | Dépêche AFP, à ouvrir pour la date exacte et les chiffres. |
+| athle.fr (Fédération française d'athlétisme, actualités) | https://www.athle.fr/actualites/ (pages de résultats remontées) | Athlétisme | 18/12/2026 : pages vues, toutes de saisons passées, non ouvertes | Candidat fédéral à trouver : tester un flux ou une page datée de décembre 2026. |
+| cyclingnews.com (archives de décembre 2026) | https://www.cyclingnews.com/news/archive/2026/12/ | Cyclisme | 18/12/2026 : page d'archive vue en recherche, non ouverte | Candidat cyclisme (anglais), à tester sur une page datée. |
+| Recherches athlétisme, judo, cyclisme, basket, Combrailles | sans adresse unique | Sport, local | 18/12/2026 : aucun résultat daté de décembre 2026 ; Combrailles : aucun article local daté du 16 au 18/12 | Rubriques restées vides. Les pages remontées (dicodusport.fr, Écartés, non ouvert) datent des saisons précédentes. |
+| dicodusport.fr, figaronautisme.meteoconsult.fr, stephanelarue.com | vus en résultats de recherche, non ouverts | Divers | 18/12/2026 : non ouverts | dicodusport.fr et figaronautisme (domaines « Écartés ») : non utilisés. stephanelarue.com : non identifié, non retenu. |
+
+Bilan du 18/12 : aucune adresse de flux nouvelle n'a été ouverte. Aucun flux du relevé n'a échoué (tous en OK) ; plusieurs flux restent muets (Surfer Today, Snowsurf, Framboise 314, Inserm) : voir la revue du 28/12.
+
+## Décisions de revue du 18/12/2026 (agrégateur)
+| Source | Décision | Raison |
+|---|---|---|
+| Arduino Blog | Promu (Bricolage) | Cinq relevés lus, daté, source primaire (shield UWB UNO Q recoupé par CNX). |
+| Motorsport WRC | Promu (Sport, auto) | Cinq relevés lus, 3 articles datés utiles aujourd'hui (Monte-Carlo, Lancia, M-Sport). |
+| Quanta Magazine | Promu (Sciences) | Fiable et daté ; peu d'articles mais de haute qualité ; la page d'article est refusée à WebFetch, seul le chapeau du relevé sert. |
+| Raspberry Pi (blog officiel) | À l'essai | Article du jour promotionnel (badge « Powered by »). |
+| Tip & Shaft, Yachting World | À l'essai | Un à cinq articles, peu exploités (Yachting World : un fait judiciaire écarté). |
+| Alpine Mag, Planetski, Unofficial Networks | À l'essai | Chapeaux pauvres ou contenu nord-américain ; Planetski donne une prévision Pyrénées non recoupée. |
+| 3Dnatives | À l'essai | Erreur de fait du 17/12 (NeVA) non encore compensée ; titres seuls aujourd'hui. |
+| Lemmy selfhosted | À l'essai | Tendance utile (Anna's Archive confirmée par Next et Korben), pas une source éditoriale. |
+| Surfer Today (skate et surf), Snowsurf, Framboise 314, Inserm | À l'essai | Cinq jours à 0 article ; retrait le 28/12 si rien. |
+| guide-ski.fr | Retiré des candidats | Erreur serveur trois jours de suite (16 à 18/12) et refus d'autorisation sur la page des dates ; ne plus retenter, utiliser sancy.com, lelioran.com et reussir.fr. |
+
+Nouvelles sources testées par l'agrégateur le 18/12 :
+| Source | Adresse | Rubrique | Essai | Avis |
+|---|---|---|---|---|
+| oasport.it (sport italien, programmes) | https://www.oasport.it/2026/12/quando-le-prossime-gare-di-sci-alpino-arrivano-val-gardena-e-st-moritz/ | Ski alpin | 18/12 : réussi (horaires 2026 lisibles, article du 13/12) | Candidat agenda ski alpin : fiable, horaires locaux donnés sans fuseau (CET). Flux non testé. |
+| lapresse.it (édition anglaise) et wtbx.com (dépêche Reuters) | https://uk.lapresse.it/sport-en/2026/12/17/skiing-world-cup-paris-wins-the-val-gardena-downhill-ahead-of-odermatt-casse-finishes-3rd/ | Ski alpin | 18/12 : réussi | Bon recoupement de résultats avec Ski Racing. |
+| sec.gov (communiqués GRAIL) | https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/ex991december152026pressre.htm | Santé | 18/12 : réussi | Source primaire mais partie intéressée : toujours la recouper. |
+| ascopost.com, abc7.com, qmul.ac.uk, biopharmadive.com | voir dossier du 18/12 | Santé | 18/12 : réussis | Bons recoupements santé. Pas de flux testé ; ascopost.com et qmul.ac.uk : candidats santé. |
+| energynews.pro, connaissancedesenergies.org (AFP) | https://energynews.pro/en/cea-sustains-a-plasma-for-2322-seconds-in-the-west-tokamak | Sciences, énergie | 18/12 : réussis | Dépêches datées ; connaissancedesenergies.org reprend l'AFP. |
+| interestingengineering.com | https://interestingengineering.com/videos/chinas-hh70-just-held-fusion-plasma-for-5-5-hours-a-new-tokamak-record | Sciences, énergie | 18/12 : réussi | Média généraliste de technologie : annonces à recouper (une affirmation contestée). |
+| arxiv.org | https://arxiv.org/abs/1512.07088 | Sciences | 18/12 : réussi | Source primaire pour le fond scientifique ; vérifier l'année de l'étude. |
+| monumentum.fr | https://monumentum.fr/monument-historique/pa00092127/esteil-eglise-saint-jean | Région | 18/12 : réussi | Fiche patrimoine (base Mérimée) utile pour les fiches locales. |
+| Refus d'autorisation (non retentés) | phys.org (Galleri), next.ink (fusion), quantamagazine.com, nature.com, skiracing.com, sportschau.de (ouvert, résultats 2025), sports.orange.fr et dicodusport.fr (domaines écartés, non ouverts) | Divers | 18/12 | Aucun contournement. |
+| Recherche rats-taupes nus, étoile de Bethléem, supraconductivité, GPT-6.3, TikTok 1,91 Md€, CGI-Aubay | sans adresse unique | Divers | 18/12 : aucun recoupement trouvé | Sujets laissés SOURCE UNIQUE ou écartés dans le dossier. |
+
+Pièges notés le 18/12 : (1) les recherches sur une victoire de Dominik Paris à Val Gardena remontent d'abord 2023 et celles d'Odermatt 2025 : toujours confirmer l'année par une dépêche datée ; (2) sportschau.de (« Ersatz Beaver Creek ») donnait la descente du 18/12/2025, pas 2026.

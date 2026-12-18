@@ -1,5 +1,5 @@
 # Flux RSS du podcast quotidien
-Vérifié le 17/12/2026. Règles : pas de politique, pas de football, sources reconnues, articles détaillés.
+Vérifié le 18/12/2026. Règles : pas de politique, pas de football, sources reconnues, articles détaillés.
 Quand un sujet fait débat, donner plusieurs points de vue.
 Priorité sport : ski (alpin, biathlon, fond) et handball.
 
@@ -23,6 +23,7 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Auto, Nextgen-Auto F1 : https://motorsport.nextgen-auto.com/spip.php?page=backend
 - Auto, Motorsport F1 : https://fr.motorsport.com/rss/f1/news/
 - Auto, Motorsport Endurance : https://fr.motorsport.com/rss/wec/news/
+- Auto, Motorsport WRC (promu le 18/12) : https://fr.motorsport.com/rss/wrc/news/
 - Auto, F1i : https://f1i.com/feed
 - Auto, AutoHebdo : https://www.autohebdo.fr/feed
 - Ski alpin : compléter par recherche web chaque jour (guide-ski.fr, sites des organisateurs, FIS)
@@ -56,6 +57,7 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - CNX Software (cartes et matériel, écarter les articles sponsorisés) : https://www.cnx-software.com/feed/
 - MiniMachines : https://www.minimachines.net/feed
 - Jeff Geerling : https://www.jeffgeerling.com/blog.xml
+- Arduino Blog (promu le 18/12) : https://blog.arduino.cc/feed/
 
 ## Nouvelles technologies et sciences
 - Futura : https://www.futura-sciences.com/rss/actualites.xml
@@ -66,6 +68,7 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Phys.org (anglais) : https://phys.org/rss-feed/
 - ScienceDaily (anglais, vérifier la date de l'étude) : https://www.sciencedaily.com/rss/top/science.xml
 - Archéologie, Archaeology Magazine : https://archaeology.org/feed/
+- Quanta Magazine (anglais, promu le 18/12) : https://www.quantamagazine.org/feed/
 
 ## Militaire
 - Zone Militaire (Opex360) : https://www.opex360.com/feed/
@@ -95,14 +98,11 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Glisse, Unofficial Networks : https://unofficialnetworks.com/feed/
 - Ski alpin, Planetski : https://www.planetski.eu/feed/
 - Bricolage, Framboise 314 (Raspberry Pi) : https://www.framboise314.fr/feed/
-- Bricolage, Arduino Blog : https://blog.arduino.cc/feed/
 - Bricolage, Raspberry Pi : https://www.raspberrypi.com/news/feed/
 - Impression 3D, 3Dnatives : https://www.3dnatives.com/feed/
 - Voile, Tip & Shaft : https://www.tipandshaft.com/feed/
 - Voile, Yachting World : https://www.yachtingworld.com/feed
-- Auto, Motorsport WRC : https://fr.motorsport.com/rss/wrc/news/
 - Sciences, Inserm (santé, recherche) : https://presse.inserm.fr/feed/
-- Sciences, Quanta Magazine (anglais) : https://www.quantamagazine.org/feed/
 
 ## Écartés (inaccessibles à mon outil de lecture, à ne pas contourner)
 Numerama, Frandroid, Le Monde, franceinfo, L'Équipe, BFM, RFI, France 24, BBC Business,
