@@ -229,3 +229,43 @@ Nouvelles sources testées par l'agrégateur le 18/12 :
 | Recherche rats-taupes nus, étoile de Bethléem, supraconductivité, GPT-6.3, TikTok 1,91 Md€, CGI-Aubay | sans adresse unique | Divers | 18/12 : aucun recoupement trouvé | Sujets laissés SOURCE UNIQUE ou écartés dans le dossier. |
 
 Pièges notés le 18/12 : (1) les recherches sur une victoire de Dominik Paris à Val Gardena remontent d'abord 2023 et celles d'Odermatt 2025 : toujours confirmer l'année par une dépêche datée ; (2) sportschau.de (« Ersatz Beaver Creek ») donnait la descente du 18/12/2025, pas 2026.
+
+## Essais du 19/12/2026 (collecteur)
+| Source | Adresse | Rubrique | Essais (dates) | Avis |
+|---|---|---|---|---|
+| altabadia.org (événement, Coupe du monde ski alpin Alta Badia, 2e essai) | https://www.altabadia.org/it/events/audi-fis-ski-world-cup-alta-badia.html | Ski alpin | 19/12/2026 : réussi (page ouverte par WebFetch ; géant dimanche 20 à 10 h 30 et 13 h 30, slalom lundi 21 à 17 h 45 et 21 h) | Agenda fiable, horaires locaux (même fuseau que Paris). Incohérence interne sur la date du géant (20 ou 21) : à reconfirmer. Pas de chaîne TV indiquée. Page d'événement, pas un flux. |
+| reussir.fr (presse régionale, Le Lioran, 2e essai) | https://www.reussir.fr/articles/le-lioran-en-attendant-noel-et-la-neige | Montagne, station | 19/12/2026 : réussi (article du 13/12 relu) | L'article annonce une ouverture le « vendredi 19 décembre », or le 19/12/2026 est un samedi : date à reconfirmer sur la station. Pas de flux. À retester, puis à retirer si contredit par lelioran.com. |
+| lelioran.com | non ouvert | Montagne | 19/12/2026 : non tenté (pas d'adresse vue en recherche) | À tenter au prochain lancement pour reconfirmer l'ouverture. |
+| tennistourtalk.com (Next Gen ATP Finals) | adresse vue en résultat de recherche, non ouverte | Tennis | 19/12/2026 : titre seul lu (finale du 13/12) | Recoupe la dépêche dhnet.be du 12/12. Pas de flux. |
+| guide-ski.fr (résultats Hochfilzen, et programme) | adresse vue en résultat de recherche, non ouverte | Biathlon | 19/12/2026 : non ouvert | Candidat retiré le 18/12 : ne pas l'ouvrir. Les résultats de Hochfilzen remontés datent de 2025-2026 (piège d'année). |
+| dicodusport.fr, figaronautisme.meteoconsult.fr | adresses vues en résultats de recherche | Biathlon, voile | 19/12/2026 : non ouverts | Domaines « Écartés » : ne pas ouvrir, ne pas retenter. |
+| Recherches Combrailles (Saint-Éloy, Pontaumur, Combrailles) | sans adresse unique | Local | 19/12/2026 : résultats d'annuaires et de collectivités, aucun article daté des 16 au 19/12 | Manque persistant. Pas de source locale retenue. |
+| Recherches Top 14 (journée 12), rugby | sans adresse unique | Rugby | 19/12/2026 : pages de la journée 11 ou 12 et classements, aucune date fiable de décembre 2026 exploitable | Rubrique vide faute de résultat vérifié. |
+| Nouveaux flux (aucun) | aucune adresse de flux vue | Divers | 19/12/2026 : aucune adresse de flux nouvelle vue en recherche | Rien ajouté à flux-rss.md. |
+
+## Écartés (ajouts du 19/12/2026, agrégateur)
+| Source | Raison |
+|---|---|
+| skiracing.com (flux https://skiracing.com/feed/) | Refus par robots.txt au relevé du 19/12 (échec confirmé) ; les pages d'articles étaient déjà refusées les 14, 17 et 18/12. Retiré de la section Sport de flux-rss.md, ajouté à « Écartés ». Ne pas réessayer. Pour le ski alpin : oasport.it, lapresse.it, valgardena.it, altabadia.org, ski-biathlon.fr, TopSkiNews. |
+
+## Décisions de revue du 19/12/2026 (agrégateur)
+| Source | Décision | Raison |
+|---|---|---|
+| skiracing.com | Écartée | Refus robots.txt (voir ci-dessus). |
+| NASA (flux news-release) | À l'essai, retenter | Erreur 429 (limite de requêtes), pas un refus. À retenter au prochain relevé ; retirer si échec trois jours de suite. |
+| yacht.de (Golden Globe) | Promu (voile, complément par recherche) | Lu les 14, 15 et 19/12, daté, détaillé ; réserve : chiffre d'avance de Guillou plus élevé que Yachting Monthly. Recouper. |
+| Yachting Monthly | À l'essai | Deux jours lus (15 et 19/12), bonne deuxième source ; pas de flux. |
+| sancy.com (fiches Super-Besse, Mont-Dore) | Promu (complément région) | Fiches officielles lues les 15, 18 et 19/12 ; dates d'ouverture fiables, mais mises à jour rares (29/10 et 03/11) : ne donnent pas l'état du jour. |
+| altabadia.org, valgardena.it | À l'essai | Programmes officiels clairs (lus 15 et 19/12) ; utiles pour l'agenda, pas des flux. À retenter avant Noël. |
+| reussir.fr (article Lioran) | À l'essai, avec réserve | Erreur de jour (« vendredi 19 ») ; information utile mais à reconfirmer sur lelioran.com. |
+| selectra.info | Recoupement ponctuel | Chaînes TV de l'Euro (article du 02/12) ; généraliste, utile une fois. |
+| economiematin.fr | Recoupement ponctuel | Détaillé sur la fusion (WEST contre HH70) ; généraliste économique. |
+| globaltimes.cn (Xinhua) | Recoupement ponctuel, avec réserve | Relaie une annonce d'entreprise sans vérification indépendante ; ne jamais s'en servir seul. |
+| devdiscourse.com | Recoupement ponctuel | Dépêche datée sur le Pipe Masters ; reprise d'agence. |
+| Surfer Today (skate et surf), Snowsurf, Framboise 314, Inserm | À l'essai | Toujours 0 article au relevé du 19/12 ; retrait le 28/12 si rien. |
+| Jeff Geerling, Tip & Shaft, CNRS, Quanta, Arduino, 3Dnatives, Raspberry Pi, Yachting World, Altitude News, Planetski | Inchangé | 1 à 3 articles, non en échec ; Quanta, Arduino et Altitude News déjà promus. |
+| Lemmy selfhosted | À l'essai | Tendance seulement. |
+| Pages non obtenues le 19/12 | Non retentées | Autorisation sans réponse : lemagit.fr, sailingscuttlebutt.com, ffhandball.fr, energynews.pro, interestingengineering.com. Aucun contournement. |
+| guide-ski.fr | Reste retiré | Apparaît dans les résultats de recherche (week-end 19-20/12) : non ouvert. |
+
+Bilan du 19/12 : aucun nouveau flux ouvert. Le relevé est sain, sauf skiracing.com (refus robots.txt, à inscrire dans « Écartés » par l'agrégateur) et nasa.gov (429, à retenter). Deux pièges confirmés : l'année des résultats (Hochfilzen, Val Gardena) et une date de jour de la semaine erronée dans un article (Le Lioran).

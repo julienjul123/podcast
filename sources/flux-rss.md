@@ -10,7 +10,6 @@ Priorité sport : ski (alpin, biathlon, fond) et handball.
 - Biathlon, Biathlon Live (spécialiste) : https://biathlonlive.com/feed/
 - Ski nordique, Nordic Mag : https://www.nordicmag.info/feed/
 - Ski de fond, FasterSkier (anglais) : https://fasterskier.com/feed/
-- Ski alpin, Ski Racing : https://skiracing.com/feed/
 - Glisse, Vojo (VTT) : https://www.vojomag.com/feed/
 - Glisse, Surf Session : https://www.surfsession.com/feed/
 - Glisse, Snowsurf (snowboard) : https://www.snowsurf.com/feed/
@@ -115,3 +114,8 @@ Refusés par robots.txt (14/12/2026) : dicodusport.fr, sports.orange.fr, navalne
 - Hacker News et Lobsters (refus robots.txt)
 - Reddit (flux RSS arrêtés le 13/11/2026, accès public aux données en cours de fermeture)
 - World Surf League, worldsurfleague.com (refus robots.txt)
+- Ski Racing, skiracing.com (refus robots.txt au relevé du 19/12/2026 ; retiré de la section Sport, ne pas réessayer)
+
+## Compléments par recherche web (promus le 19/12, pas des flux)
+- Voile : yacht.de (Golden Globe, lu les 14, 15 et 19/12, daté)
+- Montagne régionale : fiches sancy.com des stations (Super-Besse, Mont-Dore), dates d'ouverture ; lelioran.com à tenter
